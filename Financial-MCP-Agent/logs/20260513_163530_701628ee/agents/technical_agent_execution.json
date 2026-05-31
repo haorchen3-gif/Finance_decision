@@ -1,0 +1,33 @@
+{
+  "agent_name": "technical_agent",
+  "start_time": "2026-05-13T16:35:30.944204",
+  "start_timestamp": 1778661330.9442048,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T16:36:35.757498",
+  "end_timestamp": 1778661395.7574983,
+  "execution_time_seconds": 64.81329345703125,
+  "output_data": {
+    "technical_analysis_length": 1993,
+    "analysis_preview": "感谢你的请求。当前情况说明如下：\n\n- 我尝试使用可用的数据工具获取茅台（sh.600519）的基本信息和最近3–6个月的历史日线K线数据，但数据获取过程返回了错误，无法产出可用的价格数据或表格。\n- 具体反馈包括 Baostock API 的数据获取错误（如“用户未登录”、“数据获取错误”等）。因此无法在本次对话中给出带有实际数值的技术分析结果。\n\n当前可提供的内容与下一步计划\n\n1) 目前已知信息\n- 最新交易日期：2026-05-13（由系统提供的最近交易日信息）\n- 由于无法取得价格数据与基本信息，无法在当前会话中给出具体的价格、成交量及各项指标的数值结果。\n\n2) 我能提供的技术分析框架与解读方法（在数据可用时将据此产出实际数值）\n- 基本信息与最新价格\n  - 股票代码、名称、交易所、上市日期等基本信息。\n  - 最新收盘价、今日日内数据（如成交价、涨跌幅、成交量等）。\n- 历史K线数据（最近3–6个月，日线为主）\n  - 以 OHLCV（开盘、最高、最低、收盘、成交量、成交额）为基本单位。\n  - 通过对比不同区间的价格，可以判断总体趋势（上升、下降、盘整）。\n- 价格趋",
+    "llm_execution_time": 63.23412752151489,
+    "total_execution_time": 64.81329345703125
+  },
+  "success": true,
+  "error": null
+}

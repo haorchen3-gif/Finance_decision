@@ -1,0 +1,32 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-29T22:24:44.365099",
+  "start_timestamp": 1780064684.3650992,
+  "input_data": {
+    "user_query": "帮我看看五粮液这只股票值得投资吗",
+    "stock_code": null,
+    "company_name": "五粮液",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T22:26:08.229708",
+  "end_timestamp": 1780064768.2297082,
+  "execution_time_seconds": 83.86360716819763,
+  "output_data": {
+    "news_analysis_length": 6163,
+    "analysis_preview": "现在我有足够的数据来进行全面的新闻分析。让我整理分析报告。\n\n---\n\n# 📰 五粮液（sz.000858）新闻深度分析报告\n\n**报告日期：2026年5月29日 | 当前股价：约84元（前复权约1484元）**\n\n---\n\n## 一、最新新闻汇总与情感/风险评估\n\n### 新闻1：五粮液百亿分红落地，全力冲刺2026年业绩增长\n| 项目 | 内容 |\n|------|------|\n| **来源** | 百度新闻/股东会报道 |\n| **发布日期** | 2026年5月18日 |\n| **核心内容** | 五粮液召开临时股东会，通过2025年度利润分配方案，全年不低于200亿元分红（中期已分红100亿，拟再分红100.07亿），同时推进80-100亿元股份回购。 |\n| **情感评分** | ⭐⭐⭐⭐⭐ **5分（极正面）** |\n| **风险评估** | ⭐ **1分（极低风险）** |\n| **股价影响** | 重大利好。百亿分红+回购组合拳直接提振股东信心，对股价形成强力支撑。 |\n\n### 新闻2：五粮液提出\"三大承诺\"：持续提振股东信心\n| 项目 | 内容 |\n|-----",
+    "llm_execution_time": 82.23507165908813,
+    "total_execution_time": 83.86360716819763
+  },
+  "success": true,
+  "error": null
+}

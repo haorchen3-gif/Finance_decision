@@ -1,0 +1,33 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-05-13T23:32:34.044377",
+  "start_timestamp": 1778686354.0443773,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T23:33:50.202503",
+  "end_timestamp": 1778686430.2025037,
+  "execution_time_seconds": 76.15712666511536,
+  "output_data": {
+    "value_analysis_length": 3653,
+    "analysis_preview": "现在我有足够的数据来提供全面的估值分析报告。\n\n---\n\n# 贵州茅台（sh.600519）估值分析报告\n\n**分析日期：2026年5月13日 | 最新收盘价：10,069.9元**\n\n---\n\n## 一、公司基本信息\n\n| 项目 | 数据 |\n|------|------|\n| 公司名称 | 贵州茅台 |\n| 上市日期 | 2001-08-27 |\n| 行业 | 酒、饮料和精制茶制造业 |\n| 总股本 | 约12.56亿股 |\n| 最新股价 | **10,069.9元** |\n| 总市值 | **约1.26万亿元** |\n\n---\n\n## 二、核心估值指标（当前）\n\n| 估值指标 | 当前值 | 含义 |\n|----------|--------|------|\n| **PE(TTM)** | **20.35倍** | 滚动市盈率 |\n| **PB(MRQ)** | **6.21倍** | 市净率 |\n| **PS(TTM)** | **9.60倍** | 市销率 |\n| **PCF(NCF TTM)** | **1,185倍** | 市现率（含大量预收款，参考意义有限） |\n\n--",
+    "llm_execution_time": 74.28958058357239,
+    "total_execution_time": 76.15712666511536
+  },
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-29T22:01:22.638101",
+  "start_timestamp": 1780063282.6381018,
+  "input_data": {
+    "user_query": "帮我看看五粮液(000858)这只股票值得投资吗",
+    "stock_code": "sz.000858",
+    "company_name": "五粮液",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_五粮液_000858_20260529_220122.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "technical_analysis",
+      "news_analysis",
+      "value_analysis_error",
+      "value_analysis",
+      "fundamental_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T22:01:37.837136",
+  "end_timestamp": 1780063297.837136,
+  "execution_time_seconds": 15.199034214019775,
+  "output_data": {
+    "stress_test_length": 2839,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议（长期投资者可关注估值回调至合理区间后的配置机会；短期需警惕高估值下的回调风险）整体偏向谨慎观望，但存在关键假设脆弱点。当前报告对“估值过高”的警告（PE超170倍）与新闻中“当前PE约25倍”存在严重冲突，且未充分消化会计差错更正、高管动荡和价格倒挂等重大负面信号。建议**维持但降低信心**，并明确提示投资者：当前股价的合理估值区间存在巨大不确定性，需等待更多数据验证财务数据的可信度。\n\n### 关键隐含假设\n1. **假设内容**：当前股价（1,484元）对应的PE约170-180倍，估值过高。\n   - **支撑依据**：基于2024年EPS 8.21元和2025年TTM EPS 8.32元计算。\n   - **脆弱性评级**：**高**。该假设与新闻中“当前PE约25倍”的表述直接矛盾，且未考虑2025年会计差错更正对EPS的修正（2025年全年净利润仅89.54亿元，对应EPS约2.31元）。若采用修正后数据，当前PE约为642倍，估值风险被严重低估。\n\n2. **假设内容**：五粮液基本面“极为优秀”，盈利能力（毛利率7",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_五粮液_000858_20260529_220122.md",
+    "llm_execution_time": 15.193029403686523,
+    "total_execution_time": 15.199034214019775
+  },
+  "success": true,
+  "error": null
+}

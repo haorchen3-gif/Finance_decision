@@ -1,0 +1,41 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-29T23:22:55.087568",
+  "start_timestamp": 1780068175.0875685,
+  "input_data": {
+    "user_query": "帮我看看五粮液这只股票值得投资吗",
+    "stock_code": "Unknown Stock",
+    "company_name": "五粮液",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_帮我看看五粮液这只股票值得投资吗_20260529_232255.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "technical_analysis",
+      "value_analysis",
+      "news_analysis",
+      "fundamental_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T23:23:19.218131",
+  "end_timestamp": 1780068199.2181313,
+  "execution_time_seconds": 24.129563331604004,
+  "output_data": {
+    "stress_test_length": 2907,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议“谨慎观望（中性偏负面）”整体稳健，但存在过度依赖2026年Q1业绩反弹信号、低估渠道模式崩溃长期影响的风险。建议**维持但降低信心**，核心脆弱点在于：2025年财务数据修正的“信任赤字”尚未定价，且2026年Q1经营现金流恶化与销售费用暴增的组合，可能预示业绩修复不可持续。当前技术面反弹信号与基本面恶化之间的背离，使建议的短期操作部分（如“关注1,500元关口”）依据不足。\n\n### 关键隐含假设\n\n1. **假设内容：** 2026年Q1业绩反弹（营收+33.67%，净利润+82.57%）是渠道改革成效的初步验证，具有可持续性。\n   - **支撑依据：** 2026年Q1季报数据，春节动销向好新闻。\n   - **脆弱性评级：** **高**。反弹主要基于“上年同期基数较低”，且经营现金流大降116%、销售费用暴增145.6%表明增长可能由大量营销投入驱动，而非内生需求恢复。前置基本面分析已指出CFO/净利润为-0.30，盈利质量存疑。\n\n2. **假设内容：** 五粮液的品牌护城河和毛利率（77%+）未受根本性侵蚀，长期价",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_帮我看看五粮液这只股票值得投资吗_20260529_232255.md",
+    "llm_execution_time": 24.12556290626526,
+    "total_execution_time": 24.129563331604004
+  },
+  "success": true,
+  "error": null
+}

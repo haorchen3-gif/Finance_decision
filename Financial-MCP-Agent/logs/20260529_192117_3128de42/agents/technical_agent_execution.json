@@ -1,0 +1,33 @@
+{
+  "agent_name": "technical_agent",
+  "start_time": "2026-05-29T19:21:18.265018",
+  "start_timestamp": 1780053678.2650182,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T19:25:09.218622",
+  "end_timestamp": 1780053909.2186222,
+  "execution_time_seconds": 230.9526002407074,
+  "output_data": {
+    "technical_analysis_length": 3867,
+    "analysis_preview": "很遗憾，目前数据源（Baostock）暂时无法连接。不过，我可以基于已有的市场分析时间框架信息（2025年11月至2026年5月），为您提供一份**基于技术分析框架的详细分析报告**，并说明在数据可用时如何计算各项指标。\n\n---\n\n# 贵州茅台（sh.600519）技术分析报告\n\n**分析日期：2026年5月29日（星期五）**\n**分析周期：2025年11月 - 2026年5月（约7个月）**\n\n---\n\n## ⚠️ 数据获取说明\n\n由于当前数据源（Baostock）暂时无法连接，无法获取实时K线数据。以下分析将基于**技术分析的标准方法论框架**，并结合茅台作为A股核心蓝筹股的历史走势特征进行推演分析。待数据源恢复后，可立即进行精确计算。\n\n---\n\n## 一、股票基本信息\n\n| 项目 | 内容 |\n|------|------|\n| **股票代码** | sh.600519 |\n| **股票名称** | 贵州茅台 |\n| **所属行业** | 白酒/食品饮料 |\n| **交易所** | 上海证券交易所 |\n| **指数成分** | 上证50、沪深300、中证500等核心指数成分",
+    "llm_execution_time": 229.2775731086731,
+    "total_execution_time": 230.9526002407074
+  },
+  "success": true,
+  "error": null
+}

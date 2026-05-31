@@ -1,0 +1,43 @@
+{
+  "agent_name": "summary_agent",
+  "start_time": "2026-05-29T20:07:18.776083",
+  "start_timestamp": 1780056438.776084,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "available_analyses": {
+      "fundamental": true,
+      "technical": true,
+      "value": true,
+      "news": true
+    },
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "news_analysis",
+      "fundamental_analysis_error",
+      "fundamental_analysis",
+      "technical_analysis",
+      "value_analysis"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T20:07:47.618903",
+  "end_timestamp": 1780056467.6189039,
+  "execution_time_seconds": 28.841811895370483,
+  "output_data": {
+    "final_report_length": 83,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260529_200747.md",
+    "report_preview": "# 贵州茅台(600519.SH) 综合分析报告\n\n## 执行摘要\n\n**分析基准时间：2026年05月29日 (2026-05-29) 星期五 20:02:35**",
+    "llm_execution_time": 28.834638833999634,
+    "total_execution_time": 28.841811895370483
+  },
+  "success": true,
+  "error": null
+}

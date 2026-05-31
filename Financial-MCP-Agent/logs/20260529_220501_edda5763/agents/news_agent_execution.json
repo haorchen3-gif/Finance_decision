@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-29T22:05:02.032722",
+  "start_timestamp": 1780063502.0327222,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T22:06:22.058960",
+  "end_timestamp": 1780063582.0589604,
+  "execution_time_seconds": 80.02473068237305,
+  "output_data": {
+    "news_analysis_length": 5475,
+    "analysis_preview": "好的，我已经收集了足够的信息。现在让我进行全面的新闻分析报告。\n\n---\n\n# 🏆 贵州茅台（600519.SH）新闻深度分析报告\n\n**分析日期：2026年5月29日（星期五）**\n**当前股价：约9,934元（前复权）** | **市值：约1.72万亿元**\n\n---\n\n## 一、📰 最新新闻汇总与情感/风险评估\n\n### 新闻1：贵州茅台2025年度股东会将于6月11日举行\n| 维度 | 评分 | 分析 |\n|:---|:---:|:---|\n| **情感评分** | ⭐⭐⭐⭐ **4分（正面）** | 股东会是公司与投资者沟通的重要平台，表明公司治理规范透明 |\n| **风险评分** | ⭐⭐ **2分（低风险）** | 常规年度会议，风险极低，但需关注会议中可能披露的经营信息 |\n| **潜在股价影响** | 短期中性偏正面，会议前可能吸引资金关注 |\n\n### 新闻2：贵州茅台完成30亿元股份回购——全部用于注销并减少注册资本\n| 维度 | 评分 | 分析 |\n|:---|:---:|:---|\n| **情感评分** | ⭐⭐⭐⭐⭐ **5分（极正面）** | 回购注销直接",
+    "llm_execution_time": 77.8852686882019,
+    "total_execution_time": 80.02473068237305
+  },
+  "success": true,
+  "error": null
+}

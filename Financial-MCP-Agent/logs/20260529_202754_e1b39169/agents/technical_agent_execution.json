@@ -1,0 +1,33 @@
+{
+  "agent_name": "technical_agent",
+  "start_time": "2026-05-29T20:27:54.848022",
+  "start_timestamp": 1780057674.8480227,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T20:28:50.888578",
+  "end_timestamp": 1780057730.888579,
+  "execution_time_seconds": 56.03955435752869,
+  "output_data": {
+    "technical_analysis_length": 6375,
+    "analysis_preview": "没关系，我已经有足够的数据来进行完整的技术分析了。让我整理所有数据并给出详细分析报告。\n\n---\n\n# 贵州茅台（sh.600519）技术分析报告\n\n**分析日期：2026年5月29日（星期五）**\n**数据范围：2025年11月 ~ 2026年5月（约7个月日线数据）**\n\n---\n\n## 一、股票基本信息\n\n| 项目 | 内容 |\n|------|------|\n| 股票名称 | **贵州茅台** |\n| 上市日期 | 2001年8月27日 |\n| 当前状态 | 正常交易 |\n| 最新收盘价（2026-05-29） | **9,934.35元** |\n| 当日涨跌幅 | **+3.92%**（大涨） |\n| 当日最高/最低 | 9,956.83 / 9,514.80 |\n| 当日开盘价 | 9,519.29 |\n| 市盈率（PE-TTM） | 约20.04倍 |\n| 市净率（PB-MRQ） | 约6.12倍 |\n\n---\n\n## 二、价格趋势分析\n\n### 2.1 长期趋势（2025年5月至今）\n\n从2025年5月至今，茅台经历了**完整的三段走势**：\n\n| 阶段 | 时间区间 ",
+    "llm_execution_time": 54.25013971328735,
+    "total_execution_time": 56.03955435752869
+  },
+  "success": true,
+  "error": null
+}

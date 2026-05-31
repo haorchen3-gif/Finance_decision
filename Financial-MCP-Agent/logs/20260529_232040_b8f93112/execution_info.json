@@ -1,0 +1,62 @@
+{
+  "execution_id": "20260529_232040_b8f93112",
+  "start_time": "2026-05-29T23:20:40.224766",
+  "start_timestamp": 1780068040.2247667,
+  "environment": {
+    "python_version": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+    "working_directory": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent",
+    "environment_variables": {
+      "OPENAI_COMPATIBLE_MODEL": "deepseek-chat",
+      "OPENAI_COMPATIBLE_BASE_URL": "https://api.deepseek.com",
+      "OPENAI_COMPATIBLE_API_KEY": "***"
+    }
+  },
+  "end_time": "2026-05-29T23:23:19.222131",
+  "end_timestamp": 1780068199.2221313,
+  "total_execution_time_seconds": 158.9973645210266,
+  "success": true,
+  "error": null,
+  "status": "completed",
+  "summary": {
+    "agents_executed": [
+      {
+        "name": "fundamental_agent",
+        "success": true,
+        "execution_time": 95.89125919342041
+      },
+      {
+        "name": "hypothesis_stress_test_agent",
+        "success": true,
+        "execution_time": 24.129563331604004
+      },
+      {
+        "name": "main",
+        "success": false,
+        "execution_time": 0
+      },
+      {
+        "name": "news_agent",
+        "success": true,
+        "execution_time": 71.01499104499817
+      },
+      {
+        "name": "summary_agent",
+        "success": true,
+        "execution_time": 38.93054270744324
+      },
+      {
+        "name": "technical_agent",
+        "success": true,
+        "execution_time": 46.003482818603516
+      },
+      {
+        "name": "value_agent",
+        "success": true,
+        "execution_time": 63.832677364349365
+      }
+    ],
+    "llm_interactions_count": 6,
+    "tools_used_count": 0,
+    "total_files_created": 26
+  }
+}

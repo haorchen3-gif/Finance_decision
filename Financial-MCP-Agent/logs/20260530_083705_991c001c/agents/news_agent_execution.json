@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-30T08:37:05.454143",
+  "start_timestamp": 1780101425.4541435,
+  "input_data": {
+    "user_query": "帮我看看津药药业(600488)这只股票值得投资吗",
+    "stock_code": "sh.600488",
+    "company_name": "津药药业",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-30T08:38:20.677238",
+  "end_timestamp": 1780101500.6772382,
+  "execution_time_seconds": 75.22206425666809,
+  "output_data": {
+    "news_analysis_length": 5975,
+    "analysis_preview": "现在我已经收集到了足够的信息，可以进行全面的新闻分析了。\n\n---\n\n# 📰 津药药业（sh.600488）新闻分析报告\n\n**报告日期：2026年5月30日 | 分析周期：2026年4月-5月**\n\n---\n\n## 一、最新新闻汇总\n\n以下是爬取到的与津药药业相关的**10条核心新闻**，按时间顺序排列：\n\n| 序号 | 日期 | 新闻标题 | 来源 |\n|:---:|:----:|---------|:----:|\n| ① | 2026-05-29 | **津药药业涨停，成交额6.48亿元，近3日主力净流入1.44亿** | 新浪财经 |\n| ② | 2026-05-27 | **新品获批扩容眼科管线，津药药业凭老字号底蕴赋能创新发展** | 中证网 |\n| ③ | 2026-05-26 | **津药药业子公司贝美前列素滴眼液获批上市** | 同花顺 |\n| ④ | 2026-05-25 | **津药药业：贝美前列素滴眼液获药品注册证书**（累计研发投入1793万元） | 界面新闻 |\n| ⑤ | 2026-05-22 | **上海国资\"上实系\"欲清仓离场，达仁堂、津药药业控制权将",
+    "llm_execution_time": 73.0249490737915,
+    "total_execution_time": 75.22206425666809
+  },
+  "success": true,
+  "error": null
+}

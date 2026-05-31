@@ -1,0 +1,42 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-30T00:08:56.069747",
+  "start_timestamp": 1780070936.0697472,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260530_000856.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "technical_analysis",
+      "value_analysis",
+      "news_analysis",
+      "fundamental_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-30T00:09:17.635439",
+  "end_timestamp": 1780070957.6354396,
+  "execution_time_seconds": 21.56569242477417,
+  "output_data": {
+    "stress_test_length": 2622,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议“中长期买入，短期谨慎观望”整体逻辑自洽，但存在过度依赖历史估值回归的倾向，对终端价格持续下行的风险估计不足。建议**维持原评级但降低信心**，因为当前20倍PE的安全边际部分被增速放缓与终端价格下跌所侵蚀，短期反弹信号可能仅是技术性修复而非趋势反转。若飞天原箱价格跌破1600元或2026半年报增速低于预期，建议应下调至“中性”。\n\n### 关键隐含假设\n\n1. **假设内容：20倍PE是历史低位，具备安全边际，估值必然向25-30倍回归。**\n   - 支撑依据：PE处于近5年最低区间，较2021年峰值73倍下降73%。\n   - 脆弱性评级：**高**。历史低位不等于底部，估值回归依赖盈利增长或市场情绪修复。若增速持续放缓（2025年净利润-4.5%，2026Q1仅+1.37%），市场可能重新定价，20倍PE可能成为新常态而非低估。\n\n2. **假设内容：飞天原箱价格1660元是短期波动，不会持续恶化。**\n   - 支撑依据：公斤飞天逆势上涨，品牌收藏属性仍有支撑。\n   - 脆弱性评级：**高**。原箱价格是渠道健康度的核心",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260530_000856.md",
+    "llm_execution_time": 21.56169033050537,
+    "total_execution_time": 21.56569242477417
+  },
+  "success": true,
+  "error": null
+}

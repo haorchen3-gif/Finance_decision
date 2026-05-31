@@ -1,0 +1,42 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-29T20:29:45.406355",
+  "start_timestamp": 1780057785.4063559,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260529_202945.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "technical_analysis",
+      "value_analysis",
+      "news_analysis",
+      "fundamental_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T20:30:02.506513",
+  "end_timestamp": 1780057802.5065138,
+  "execution_time_seconds": 17.099159717559814,
+  "output_data": {
+    "stress_test_length": 3036,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议“中长期买入”在逻辑上自洽，但过度依赖“估值修复”这一单一假设，对增长放缓的持续性、行业周期深度以及市场情绪反转的脆弱性评估不足。当前建议的信心水平应**下调**。虽然基本面（品牌、财务）提供安全垫，但“换挡期”的利润压力、技术面的中期空头趋势以及主力资金的分歧，使得短期反弹的确定性远低于报告所暗示的26%上涨空间。建议从“买入”修正为“谨慎观望，等待右侧确认”。\n\n### 关键隐含假设\n1.  **假设内容：** 2025年净利润负增长是短期现象，2026年将恢复正增长，且Q1的1.47%增速是企稳信号。\n    *   **支撑依据：** 2026Q1营收增速回升至6.34%，i茅台销售收入暴增267%，公司提价。\n    *   **脆弱性评级：** **高**。营收增速回升主要依赖提价和i茅台放量，而非核心产品飞天茅台的自然动销增长。净利润增速远低于营收增速，表明成本费用压力（如系列酒占比提升、营销投入）正在侵蚀利润。若Q2业绩继续低于预期，该假设将被证伪。\n\n2.  **假设内容：** PE 20倍是历史低位，合理估值应修",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260529_202945.md",
+    "llm_execution_time": 17.094133138656616,
+    "total_execution_time": 17.099159717559814
+  },
+  "success": true,
+  "error": null
+}

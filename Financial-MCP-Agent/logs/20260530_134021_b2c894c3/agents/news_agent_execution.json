@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-30T13:40:21.504128",
+  "start_timestamp": 1780119621.504128,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-30T13:41:20.662437",
+  "end_timestamp": 1780119680.662438,
+  "execution_time_seconds": 59.15006113052368,
+  "output_data": {
+    "news_analysis_length": 4771,
+    "analysis_preview": "现在我已经收集了足够的数据，让我进行全面的新闻分析。\n\n---\n\n# 🏆 贵州茅台（600519）新闻深度分析报告\n\n**报告日期：2026年5月30日 | 最新交易日：2026年5月28日 | 收盘价：1,275.98元**\n\n---\n\n## 一、📰 最新新闻汇总与情感/风险评估\n\n### 新闻1：贵州茅台完成30亿元股份回购，全部注销\n| 项目 | 内容 |\n|:---|:---|\n| **来源** | 多家财经媒体（2026年5月27日） |\n| **核心内容** | 公司完成第二轮注销式回购，实际回购218.86万股（占总股本0.17%），回购均价1,370.70元/股，使用资金约30亿元。回购股份已于5月28日全部注销。回购价格区间1,252.63元~1,499.74元/股。 |\n| **情感评分** | ⭐⭐⭐⭐⭐ **5分（极正面）** |\n| **风险评估** | ⭐ **1分（极低风险）** |\n| **分析** | 注销式回购直接提升每股收益（EPS），彰显管理层对公司价值的信心。回购均价1,370.70元远高于当前股价1,275.98元，形成\"安全垫\"效应。这是茅",
+    "llm_execution_time": 57.5375440120697,
+    "total_execution_time": 59.15006113052368
+  },
+  "success": true,
+  "error": null
+}

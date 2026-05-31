@@ -1,0 +1,1417 @@
+2025-08-10 10:37:27 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 10:37:27 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 10:37:27 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 10:37:28 - src.agents.news_agent - ERROR - ✗ NewsAgent: No MCP tools available.
+2025-08-10 10:38:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 10:38:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 10:38:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 10:38:11 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 10:38:11 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 10:38:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 10:38:11 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 10:38:08
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 10:38:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 10:41:43 - src.agents.news_agent - INFO - ReAct agent execution completed in 211.56 seconds
+2025-08-10 10:41:43 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-10 10:41:43 - src.agents.news_agent - INFO - Final extracted analysis length: 2356 characters
+2025-08-10 10:41:43 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-10 10:45:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 10:45:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 10:45:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 10:46:00 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 10:46:00 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 10:46:00 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 10:46:01 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 10:45:57
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 10:46:01 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 10:50:13 - src.agents.news_agent - INFO - ReAct agent execution completed in 252.32 seconds
+2025-08-10 10:50:13 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-10 10:50:13 - src.agents.news_agent - INFO - Final extracted analysis length: 2437 characters
+2025-08-10 10:50:13 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-10 11:03:07 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 11:03:07 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 11:03:07 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 11:03:10 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 11:03:10 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 11:03:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 11:03:10 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 11:03:07
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 11:03:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 11:10:26 - src.agents.news_agent - INFO - ReAct agent execution completed in 435.45 seconds
+2025-08-10 11:10:26 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-10 11:10:26 - src.agents.news_agent - INFO - Final extracted analysis length: 2617 characters
+2025-08-10 11:10:26 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-10 11:30:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 11:30:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 11:30:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 11:30:20 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 11:30:20 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 11:30:20 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 11:30:20 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 11:30:17
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 11:30:20 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 11:36:56 - src.agents.news_agent - INFO - ReAct agent execution completed in 395.06 seconds
+2025-08-10 11:36:56 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-10 11:36:56 - src.agents.news_agent - INFO - Final extracted analysis length: 21 characters
+2025-08-10 11:36:56 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-10 20:44:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 20:44:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 20:44:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 20:44:12 - src.agents.news_agent - ERROR - ✗ NewsAgent: No MCP tools available.
+2025-08-10 20:45:34 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 20:45:34 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 20:45:34 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 20:45:36 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 20:45:36 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 20:45:36 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 20:45:36 - src.agents.news_agent - INFO - Agent input: 请对腾讯（股票代码：sz.00700）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 20:45:34
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与腾讯相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 20:45:36 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 20:52:13 - src.agents.news_agent - INFO - ReAct agent execution completed in 397.77 seconds
+2025-08-10 20:52:13 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-10 20:52:13 - src.agents.news_agent - INFO - Final extracted analysis length: 2510 characters
+2025-08-10 20:52:13 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-10 20:53:12 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 20:53:12 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 20:53:12 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 20:53:13 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 20:53:13 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 20:53:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 20:53:13 - src.agents.news_agent - INFO - Agent input: 请对腾讯（股票代码：sz.00700）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 20:53:11
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与腾讯相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 20:53:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 20:56:02 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 20:56:02 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 20:56:02 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 20:56:03 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 20:56:03 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 20:56:03 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 20:56:03 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 20:56:01
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 20:56:03 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-10 20:58:56 - src.agents.news_agent - INFO - ReAct agent execution completed in 172.89 seconds
+2025-08-10 20:58:56 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-10 20:58:56 - src.agents.news_agent - INFO - Final extracted analysis length: 2411 characters
+2025-08-10 20:58:56 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-10 21:07:56 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-10 21:07:56 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-seed-1-6-250615
+2025-08-10 21:07:56 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-10 21:07:58 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-10 21:07:58 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-10 21:07:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-10 21:07:58 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月10日 (2025-08-10) 星期日 21:07:56
+当前日期：2025-08-10
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-10 21:07:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:27:38 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:27:38 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:27:38 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:27:40 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:27:40 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:27:40 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:27:40 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:27:38
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:27:40 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:28:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:28:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:28:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:28:11 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:28:11 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:28:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:28:11 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:28:10
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:28:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:28:35 - src.agents.news_agent - INFO - ReAct agent execution completed in 54.96 seconds
+2025-08-19 22:28:35 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-19 22:28:35 - src.agents.news_agent - INFO - Final extracted analysis length: 2336 characters
+2025-08-19 22:28:35 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-19 22:30:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:30:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:30:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:30:14 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:30:14 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:30:14 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:30:14 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:30:12
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:30:14 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:30:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:30:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:30:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:30:19 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:30:19 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:30:19 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:30:19 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:30:18
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:30:19 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:31:28 - src.agents.news_agent - INFO - ReAct agent execution completed in 68.88 seconds
+2025-08-19 22:31:28 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-19 22:31:28 - src.agents.news_agent - INFO - Final extracted analysis length: 3619 characters
+2025-08-19 22:31:28 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-19 22:31:32 - src.agents.news_agent - INFO - ReAct agent execution completed in 78.12 seconds
+2025-08-19 22:31:32 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-19 22:31:32 - src.agents.news_agent - INFO - Final extracted analysis length: 3346 characters
+2025-08-19 22:31:32 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-19 22:35:17 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:35:17 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:35:17 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:35:19 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:35:19 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:35:19 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:35:19 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:35:17
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:35:19 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:36:31 - src.agents.news_agent - INFO - ReAct agent execution completed in 72.27 seconds
+2025-08-19 22:36:31 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-19 22:36:31 - src.agents.news_agent - INFO - Final extracted analysis length: 2875 characters
+2025-08-19 22:36:31 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-19 22:45:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:45:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:45:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:45:33 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:45:33 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:45:33 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:45:33 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:45:31
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:45:33 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:46:58 - src.agents.news_agent - INFO - ReAct agent execution completed in 85.82 seconds
+2025-08-19 22:46:58 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-19 22:46:58 - src.agents.news_agent - INFO - Final extracted analysis length: 3859 characters
+2025-08-19 22:46:58 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2025-08-19 22:47:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2025-08-19 22:47:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model doubao-1-5-thinking-vision-pro-250428
+2025-08-19 22:47:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2025-08-19 22:47:59 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2025-08-19 22:47:59 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2025-08-19 22:47:59 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2025-08-19 22:47:59 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2025年08月19日 (2025-08-19) 星期二 22:47:57
+当前日期：2025-08-19
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2025-08-19 22:47:59 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2025-08-19 22:49:02 - src.agents.news_agent - INFO - ReAct agent execution completed in 62.95 seconds
+2025-08-19 22:49:02 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2025-08-19 22:49:02 - src.agents.news_agent - INFO - Final extracted analysis length: 2026 characters
+2025-08-19 22:49:02 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-13 15:11:51 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 15:11:51 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-5-nano
+2026-05-13 15:11:51 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 15:11:53 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 15:11:53 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 15:11:53 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 15:11:53 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 15:11:50
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 15:11:53 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 15:11:54 - src.agents.news_agent - ERROR - ✗ NewsAgent: Error in MCP or agent execution: 404 page not found
+Traceback (most recent call last):
+  File "C:\Users\21046\Desktop\STOCK\Finance\Financial-MCP-Agent\src\agents\news_agent.py", line 159, in news_agent
+    response = await agent.ainvoke(input_data)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 3112, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 2939, in astream
+    async for _ in runner.atick(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_runner.py", line 295, in atick
+    await arun_with_retry(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 467, in ainvoke
+    ret = await coro
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 663, in acall_model
+    response = cast(AIMessage, await static_model.ainvoke(model_input, config))  # type: ignore[union-attr]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 3091, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 5454, in ainvoke
+    return await self.bound.ainvoke(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 405, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1017, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 975, in agenerate
+    raise exceptions[0]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1145, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_openai\chat_models\base.py", line 1414, in _agenerate
+    response = await self.async_client.create(**payload)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\resources\chat\completions\completions.py", line 2585, in create
+    return await self._post(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: 404 page not found
+2026-05-13 16:19:00 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 16:19:00 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-5-nano
+2026-05-13 16:19:00 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 16:19:01 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 16:19:01 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 16:19:01 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 16:19:01 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 16:19:00
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 16:19:01 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 16:19:02 - src.agents.news_agent - ERROR - ✗ NewsAgent: Error in MCP or agent execution: 404 page not found
+Traceback (most recent call last):
+  File "C:\Users\21046\Desktop\STOCK\Finance\Financial-MCP-Agent\src\agents\news_agent.py", line 159, in news_agent
+    response = await agent.ainvoke(input_data)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 3112, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 2939, in astream
+    async for _ in runner.atick(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_runner.py", line 295, in atick
+    await arun_with_retry(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 467, in ainvoke
+    ret = await coro
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 663, in acall_model
+    response = cast(AIMessage, await static_model.ainvoke(model_input, config))  # type: ignore[union-attr]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 3091, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 5454, in ainvoke
+    return await self.bound.ainvoke(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 405, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1017, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 975, in agenerate
+    raise exceptions[0]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1145, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_openai\chat_models\base.py", line 1414, in _agenerate
+    response = await self.async_client.create(**payload)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\resources\chat\completions\completions.py", line 2585, in create
+    return await self._post(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: 404 page not found
+2026-05-13 16:32:29 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 16:32:29 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-5-nano
+2026-05-13 16:32:29 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 16:32:32 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 16:32:32 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 16:32:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 16:32:32 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 16:32:29
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 16:32:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 16:32:32 - src.agents.news_agent - ERROR - ✗ NewsAgent: Error in MCP or agent execution: 404 page not found
+Traceback (most recent call last):
+  File "C:\Users\21046\Desktop\STOCK\Finance\Financial-MCP-Agent\src\agents\news_agent.py", line 159, in news_agent
+    response = await agent.ainvoke(input_data)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 3112, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 2939, in astream
+    async for _ in runner.atick(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_runner.py", line 295, in atick
+    await arun_with_retry(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 467, in ainvoke
+    ret = await coro
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 663, in acall_model
+    response = cast(AIMessage, await static_model.ainvoke(model_input, config))  # type: ignore[union-attr]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 3091, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 5454, in ainvoke
+    return await self.bound.ainvoke(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 405, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1017, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 975, in agenerate
+    raise exceptions[0]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1145, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_openai\chat_models\base.py", line 1414, in _agenerate
+    response = await self.async_client.create(**payload)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\resources\chat\completions\completions.py", line 2585, in create
+    return await self._post(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: 404 page not found
+2026-05-13 16:35:30 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 16:35:30 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-5-nano
+2026-05-13 16:35:30 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 16:35:32 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 16:35:32 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 16:35:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 16:35:32 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 16:35:30
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 16:35:32 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 16:37:32 - src.agents.news_agent - INFO - ReAct agent execution completed in 119.90 seconds
+2026-05-13 16:37:32 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-13 16:37:32 - src.agents.news_agent - INFO - Final extracted analysis length: 0 characters
+2026-05-13 16:37:32 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-13 16:43:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 16:43:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-5.4
+2026-05-13 16:43:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 16:43:13 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 16:43:13 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 16:43:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 16:43:13 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 16:43:11
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 16:43:13 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 16:44:27 - src.agents.news_agent - INFO - ReAct agent execution completed in 73.72 seconds
+2026-05-13 16:44:27 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-13 16:44:27 - src.agents.news_agent - INFO - Final extracted analysis length: 4617 characters
+2026-05-13 16:44:27 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-13 18:11:41 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 18:11:41 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-4o-mini
+2026-05-13 18:11:41 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 18:11:43 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 18:11:43 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 18:11:43 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 18:11:43 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 18:11:41
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 18:11:43 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 18:16:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 18:16:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-4o-mini
+2026-05-13 18:16:58 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 18:17:00 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 18:17:00 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 18:17:00 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 18:17:00 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 18:16:58
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 18:17:00 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 18:17:37 - src.agents.news_agent - INFO - ReAct agent execution completed in 37.19 seconds
+2026-05-13 18:17:37 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-13 18:17:37 - src.agents.news_agent - INFO - Final extracted analysis length: 1592 characters
+2026-05-13 18:17:37 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-13 18:53:46 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 18:53:46 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model claude-opus-4-7
+2026-05-13 18:53:46 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 18:53:47 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 18:53:47 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 18:53:47 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 18:53:47 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 18:53:45
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 18:53:47 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 18:53:50 - src.agents.news_agent - ERROR - ✗ NewsAgent: Error in MCP or agent execution: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgopZC3XocDthhzrZc'}
+Traceback (most recent call last):
+  File "C:\Users\21046\Desktop\STOCK\Finance\Financial-MCP-Agent\src\agents\news_agent.py", line 159, in news_agent
+    response = await agent.ainvoke(input_data)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 3112, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 2939, in astream
+    async for _ in runner.atick(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_runner.py", line 295, in atick
+    await arun_with_retry(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 467, in ainvoke
+    ret = await coro
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 663, in acall_model
+    response = cast(AIMessage, await static_model.ainvoke(model_input, config))  # type: ignore[union-attr]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 3091, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 5454, in ainvoke
+    return await self.bound.ainvoke(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 405, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1017, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 975, in agenerate
+    raise exceptions[0]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1145, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_openai\chat_models\base.py", line 1414, in _agenerate
+    response = await self.async_client.create(**payload)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\resources\chat\completions\completions.py", line 2585, in create
+    return await self._post(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgopZC3XocDthhzrZc'}
+2026-05-13 18:54:20 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 18:54:20 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model gpt-5.5-2026-04-23
+2026-05-13 18:54:20 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 18:54:22 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 18:54:22 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 18:54:22 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 18:54:22 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 18:54:20
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 18:54:22 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 18:55:56 - src.agents.news_agent - INFO - ReAct agent execution completed in 93.82 seconds
+2026-05-13 18:55:56 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-13 18:55:56 - src.agents.news_agent - INFO - Final extracted analysis length: 4757 characters
+2026-05-13 18:55:56 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-13 23:25:17 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 23:25:17 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-v4-pro
+2026-05-13 23:25:17 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 23:25:23 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 23:25:23 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 23:25:23 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 23:25:23 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 23:25:16
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 23:25:23 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 23:25:46 - src.agents.news_agent - ERROR - ✗ NewsAgent: Error in MCP or agent execution: Error code: 400 - {'error': {'message': 'The `reasoning_content` in the thinking mode must be passed back to the API.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+Traceback (most recent call last):
+  File "C:\Users\21046\Desktop\STOCK\Finance_decision\Financial-MCP-Agent\src\agents\news_agent.py", line 159, in news_agent
+    response = await agent.ainvoke(input_data)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 3112, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\main.py", line 2939, in astream
+    async for _ in runner.atick(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_runner.py", line 295, in atick
+    await arun_with_retry(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\pregel\_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\_internal\_runnable.py", line 467, in ainvoke
+    ret = await coro
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 663, in acall_model
+    response = cast(AIMessage, await static_model.ainvoke(model_input, config))  # type: ignore[union-attr]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 3091, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\runnables\base.py", line 5454, in ainvoke
+    return await self.bound.ainvoke(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 405, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1017, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 975, in agenerate
+    raise exceptions[0]
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_core\language_models\chat_models.py", line 1145, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\langchain_openai\chat_models\base.py", line 1414, in _agenerate
+    response = await self.async_client.create(**payload)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\resources\chat\completions\completions.py", line 2585, in create
+    return await self._post(
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\21046\.conda\envs\finance\lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'The `reasoning_content` in the thinking mode must be passed back to the API.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2026-05-13 23:32:34 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 23:32:34 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-13 23:32:34 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 23:32:35 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 23:32:35 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 23:32:35 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 23:32:35 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 23:32:33
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 23:32:35 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-13 23:34:01 - src.agents.news_agent - INFO - ReAct agent execution completed in 85.62 seconds
+2026-05-13 23:34:01 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-13 23:34:01 - src.agents.news_agent - INFO - Final extracted analysis length: 6493 characters
+2026-05-13 23:34:01 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-13 23:59:48 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-13 23:59:48 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-13 23:59:48 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-13 23:59:50 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-13 23:59:50 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-13 23:59:50 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-13 23:59:50 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月13日 (2026-05-13) 星期三 23:59:48
+当前日期：2026-05-13
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-13 23:59:50 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-14 00:00:55 - src.agents.news_agent - INFO - ReAct agent execution completed in 65.04 seconds
+2026-05-14 00:00:55 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-14 00:00:55 - src.agents.news_agent - INFO - Final extracted analysis length: 4581 characters
+2026-05-14 00:00:55 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 19:13:03 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 19:13:03 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 19:13:03 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 19:13:05 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 19:13:05 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 19:13:05 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 19:13:05 - src.agents.news_agent - INFO - Agent input: 请对贵州茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 19:13:03
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与贵州茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 19:13:05 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 19:14:36 - src.agents.news_agent - INFO - ReAct agent execution completed in 91.27 seconds
+2026-05-29 19:14:36 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 19:14:36 - src.agents.news_agent - INFO - Final extracted analysis length: 6399 characters
+2026-05-29 19:14:36 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 19:21:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 19:21:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 19:21:18 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 19:21:19 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 19:21:19 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 19:21:19 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 19:21:19 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 19:21:17
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 19:21:19 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 19:22:41 - src.agents.news_agent - INFO - ReAct agent execution completed in 81.42 seconds
+2026-05-29 19:22:41 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 19:22:41 - src.agents.news_agent - INFO - Final extracted analysis length: 5391 characters
+2026-05-29 19:22:41 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 19:38:51 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 19:38:51 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 19:38:51 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 19:38:52 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 19:38:52 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 19:38:52 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 19:38:52 - src.agents.news_agent - INFO - Agent input: 请对贵州茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 19:38:50
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与贵州茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 19:38:52 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 19:40:34 - src.agents.news_agent - INFO - ReAct agent execution completed in 101.54 seconds
+2026-05-29 19:40:34 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 19:40:34 - src.agents.news_agent - INFO - Final extracted analysis length: 6833 characters
+2026-05-29 19:40:34 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 20:02:35 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 20:02:35 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 20:02:35 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 20:02:37 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 20:02:37 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 20:02:37 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 20:02:37 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 20:02:35
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 20:02:37 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 20:04:07 - src.agents.news_agent - INFO - ReAct agent execution completed in 90.27 seconds
+2026-05-29 20:04:07 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 20:04:07 - src.agents.news_agent - INFO - Final extracted analysis length: 6504 characters
+2026-05-29 20:04:07 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 20:27:54 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 20:27:54 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 20:27:54 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 20:27:56 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 20:27:56 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 20:27:56 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 20:27:56 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 20:27:54
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 20:27:56 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 20:29:05 - src.agents.news_agent - INFO - ReAct agent execution completed in 68.61 seconds
+2026-05-29 20:29:05 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 20:29:05 - src.agents.news_agent - INFO - Final extracted analysis length: 5519 characters
+2026-05-29 20:29:05 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 21:44:44 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 21:44:44 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 21:44:44 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 21:44:46 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 21:44:46 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 21:44:46 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 21:44:46 - src.agents.news_agent - INFO - Agent input: 请对津药药业（股票代码：sh.600488）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 21:44:44
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与津药药业相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 21:44:46 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 21:45:40 - src.agents.news_agent - INFO - ReAct agent execution completed in 53.58 seconds
+2026-05-29 21:45:40 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 21:45:40 - src.agents.news_agent - INFO - Final extracted analysis length: 4570 characters
+2026-05-29 21:45:40 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 21:59:14 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 21:59:14 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 21:59:14 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 21:59:16 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 21:59:16 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 21:59:16 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 21:59:16 - src.agents.news_agent - INFO - Agent input: 请对五粮液（股票代码：sz.000858）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 21:59:13
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与五粮液相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 21:59:16 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 22:00:19 - src.agents.news_agent - INFO - ReAct agent execution completed in 63.40 seconds
+2026-05-29 22:00:19 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 22:00:19 - src.agents.news_agent - INFO - Final extracted analysis length: 5246 characters
+2026-05-29 22:00:19 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 22:05:02 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 22:05:02 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 22:05:02 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 22:05:04 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 22:05:04 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 22:05:04 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 22:05:04 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 22:05:01
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 22:05:04 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 22:06:22 - src.agents.news_agent - INFO - ReAct agent execution completed in 77.89 seconds
+2026-05-29 22:06:22 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 22:06:22 - src.agents.news_agent - INFO - Final extracted analysis length: 5475 characters
+2026-05-29 22:06:22 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 22:14:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 22:14:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 22:14:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 22:14:11 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 22:14:11 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 22:14:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 22:14:11 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 22:14:10
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 22:14:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 22:15:03 - src.agents.news_agent - INFO - ReAct agent execution completed in 51.60 seconds
+2026-05-29 22:15:03 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 22:15:03 - src.agents.news_agent - INFO - Final extracted analysis length: 5379 characters
+2026-05-29 22:15:03 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 22:24:44 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 22:24:44 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 22:24:44 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 22:24:45 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 22:24:45 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 22:24:45 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 22:24:45 - src.agents.news_agent - INFO - Agent input: 请对五粮液（股票代码：Unknown）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 22:24:44
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与五粮液相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 22:24:45 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 22:26:08 - src.agents.news_agent - INFO - ReAct agent execution completed in 82.24 seconds
+2026-05-29 22:26:08 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 22:26:08 - src.agents.news_agent - INFO - Final extracted analysis length: 6163 characters
+2026-05-29 22:26:08 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 23:02:31 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 23:02:31 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 23:02:31 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 23:02:33 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 23:02:33 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 23:02:33 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 23:02:33 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 23:02:31
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 23:02:33 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 23:03:34 - src.agents.news_agent - INFO - ReAct agent execution completed in 61.14 seconds
+2026-05-29 23:03:34 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 23:03:34 - src.agents.news_agent - INFO - Final extracted analysis length: 5665 characters
+2026-05-29 23:03:34 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 23:17:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 23:17:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 23:17:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 23:17:10 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 23:17:10 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 23:17:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 23:17:10 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 23:17:08
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 23:17:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 23:18:10 - src.agents.news_agent - INFO - ReAct agent execution completed in 60.32 seconds
+2026-05-29 23:18:10 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 23:18:10 - src.agents.news_agent - INFO - Final extracted analysis length: 5675 characters
+2026-05-29 23:18:10 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 23:20:40 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 23:20:40 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 23:20:40 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 23:20:41 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 23:20:41 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 23:20:41 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 23:20:41 - src.agents.news_agent - INFO - Agent input: 请对五粮液（股票代码：Unknown）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 23:20:40
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与五粮液相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 23:20:41 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 23:21:51 - src.agents.news_agent - INFO - ReAct agent execution completed in 69.58 seconds
+2026-05-29 23:21:51 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 23:21:51 - src.agents.news_agent - INFO - Final extracted analysis length: 5104 characters
+2026-05-29 23:21:51 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 23:32:36 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 23:32:36 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 23:32:36 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 23:32:37 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 23:32:37 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 23:32:37 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 23:32:37 - src.agents.news_agent - INFO - Agent input: 请对五粮（股票代码：sz.000858）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 23:32:35
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与五粮相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 23:32:37 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 23:33:59 - src.agents.news_agent - INFO - ReAct agent execution completed in 82.01 seconds
+2026-05-29 23:33:59 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 23:33:59 - src.agents.news_agent - INFO - Final extracted analysis length: 6125 characters
+2026-05-29 23:33:59 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-29 23:54:48 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-29 23:54:48 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-29 23:54:48 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-29 23:54:50 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-29 23:54:50 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-29 23:54:50 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-29 23:54:50 - src.agents.news_agent - INFO - Agent input: 请对五粮（股票代码：sz.000858）进行新闻分析。
+
+当前时间：2026年05月29日 (2026-05-29) 星期五 23:54:48
+当前日期：2026-05-29
+
+请进行以下新闻分析：
+1. 爬取与五粮相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-29 23:54:50 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-29 23:56:03 - src.agents.news_agent - INFO - ReAct agent execution completed in 73.29 seconds
+2026-05-29 23:56:03 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-29 23:56:03 - src.agents.news_agent - INFO - Final extracted analysis length: 6661 characters
+2026-05-29 23:56:03 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 00:02:09 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 00:02:09 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 00:02:09 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 00:02:11 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 00:02:11 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 00:02:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 00:02:11 - src.agents.news_agent - INFO - Agent input: 请对五粮（股票代码：sz.000858）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 00:02:09
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与五粮相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 00:02:11 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 00:03:20 - src.agents.news_agent - INFO - ReAct agent execution completed in 68.72 seconds
+2026-05-30 00:03:20 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 00:03:20 - src.agents.news_agent - INFO - Final extracted analysis length: 6342 characters
+2026-05-30 00:03:20 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 00:07:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 00:07:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 00:07:08 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 00:07:10 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 00:07:10 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 00:07:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 00:07:10 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 00:07:08
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 00:07:10 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 00:08:23 - src.agents.news_agent - INFO - ReAct agent execution completed in 73.45 seconds
+2026-05-30 00:08:23 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 00:08:23 - src.agents.news_agent - INFO - Final extracted analysis length: 5195 characters
+2026-05-30 00:08:23 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 00:26:24 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 00:26:24 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 00:26:24 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 00:26:26 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 00:26:26 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 00:26:26 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 00:26:26 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 00:26:24
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 00:26:26 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 00:27:26 - src.agents.news_agent - INFO - ReAct agent execution completed in 60.11 seconds
+2026-05-30 00:27:26 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 00:27:26 - src.agents.news_agent - INFO - Final extracted analysis length: 5195 characters
+2026-05-30 00:27:26 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 00:43:25 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 00:43:25 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 00:43:25 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 00:43:27 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 00:43:27 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 00:43:27 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 00:43:27 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 00:43:25
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 00:43:27 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 00:44:47 - src.agents.news_agent - INFO - ReAct agent execution completed in 80.01 seconds
+2026-05-30 00:44:47 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 00:44:47 - src.agents.news_agent - INFO - Final extracted analysis length: 6897 characters
+2026-05-30 00:44:47 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 08:37:05 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 08:37:05 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 08:37:05 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 08:37:07 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 08:37:07 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 08:37:07 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 08:37:07 - src.agents.news_agent - INFO - Agent input: 请对津药药业（股票代码：sh.600488）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 08:37:05
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与津药药业相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 08:37:07 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 08:38:20 - src.agents.news_agent - INFO - ReAct agent execution completed in 73.02 seconds
+2026-05-30 08:38:20 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 08:38:20 - src.agents.news_agent - INFO - Final extracted analysis length: 5975 characters
+2026-05-30 08:38:20 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 13:22:47 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 13:22:47 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 13:22:47 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 13:22:49 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 13:22:49 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 13:22:49 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 13:22:49 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 13:22:47
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 13:22:49 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 13:23:51 - src.agents.news_agent - INFO - ReAct agent execution completed in 62.00 seconds
+2026-05-30 13:23:51 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 13:23:51 - src.agents.news_agent - INFO - Final extracted analysis length: 4935 characters
+2026-05-30 13:23:51 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 13:40:21 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 13:40:21 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 13:40:21 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 13:40:23 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 13:40:23 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 13:40:23 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 13:40:23 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 13:40:21
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 13:40:23 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 13:41:20 - src.agents.news_agent - INFO - ReAct agent execution completed in 57.54 seconds
+2026-05-30 13:41:20 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 13:41:20 - src.agents.news_agent - INFO - Final extracted analysis length: 4771 characters
+2026-05-30 13:41:20 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.
+2026-05-30 13:50:28 - src.agents.news_agent - INFO - 🔄 NewsAgent: Starting news analysis using ReAct framework.
+2026-05-30 13:50:28 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ChatOpenAI with model deepseek-chat
+2026-05-30 13:50:28 - src.agents.news_agent - INFO - 🔄 NewsAgent: Fetching MCP tools...
+2026-05-30 13:50:29 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully loaded 27 tools.
+2026-05-30 13:50:29 - src.agents.news_agent - INFO - Available tools: ['get_historical_k_data', 'get_stock_basic_info', 'get_dividend_data', 'get_adjust_factor_data', 'get_profit_data', 'get_operation_data', 'get_growth_data', 'get_balance_data', 'get_cash_flow_data', 'get_dupont_data', 'get_performance_express_report', 'get_forecast_report', 'get_stock_industry', 'get_sz50_stocks', 'get_hs300_stocks', 'get_zz500_stocks', 'get_trade_dates', 'get_all_stock', 'get_deposit_rate_data', 'get_loan_rate_data', 'get_required_reserve_ratio_data', 'get_money_supply_data_month', 'get_money_supply_data_year', 'get_latest_trading_date', 'get_market_analysis_timeframe', 'get_stock_analysis', 'crawl_news']
+2026-05-30 13:50:29 - src.agents.news_agent - INFO - 🔄 NewsAgent: Creating ReAct agent...
+2026-05-30 13:50:29 - src.agents.news_agent - INFO - Agent input: 请对茅台（股票代码：sh.600519）进行新闻分析。
+
+当前时间：2026年05月30日 (2026-05-30) 星期六 13:50:27
+当前日期：2026-05-30
+
+请进行以下新闻分析：
+1. 爬取与茅台相关的最新新闻（至少5条）
+2. 对每条新闻进行情感分析，评估新闻对公司的情感影响（1-5分：1=负面，2=轻微负面，3=中性，4=正面，5=极正面）
+3. 对每条新闻进行风险评估，评估新闻对公司的风险影响（1-5分：1=极低风险，2=低风险，3=中等风险，4=高风险，5=极高风险）
+4. 分析新闻对股价的潜在影响
+5. 识别关键新闻事件和趋势
+6. 提供基于新闻的综合投资建议
+
+请使用可用的工具获取实际新闻数据进行分析，确保情感分析和风险评估的准确性。如果某些新闻无法获取，请基于可用信息提供尽可能全面的分析。
+2026-05-30 13:50:29 - src.agents.news_agent - INFO - 🔄 NewsAgent: Calling ReAct agent...
+2026-05-30 13:51:14 - src.agents.news_agent - INFO - ReAct agent execution completed in 44.75 seconds
+2026-05-30 13:51:14 - src.agents.news_agent - INFO - Successfully extracted analysis from AI message.
+2026-05-30 13:51:14 - src.agents.news_agent - INFO - Final extracted analysis length: 6050 characters
+2026-05-30 13:51:14 - src.agents.news_agent - INFO - ✓ NewsAgent: Successfully completed news analysis.

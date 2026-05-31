@@ -1,0 +1,42 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-30T00:04:20.958910",
+  "start_timestamp": 1780070660.9589105,
+  "input_data": {
+    "user_query": "帮我看看五粮（000858）液这只股票值得投资吗",
+    "stock_code": "sz.000858",
+    "company_name": "五粮",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_五粮_000858_20260530_000420.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "news_analysis",
+      "technical_analysis",
+      "value_analysis",
+      "fundamental_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-30T00:04:41.158839",
+  "end_timestamp": 1780070681.1588392,
+  "execution_time_seconds": 20.19892692565918,
+  "output_data": {
+    "stress_test_length": 2598,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议“谨慎看多（中长期）”在逻辑上自洽，但过度依赖“2025年业绩深蹲是主动财务出清”这一核心叙事，且对2026年Q1经营现金流同比暴跌116%这一重大反证信号重视不足。建议**维持原评级，但显著降低信心水平**。当前股价的反弹主要由股东回报政策（回购/分红）驱动，而非基本面质量的确认，后续季度现金流数据若无法改善，建议应被下调。\n\n### 关键隐含假设\n1. **假设内容**：2025年业绩大幅下滑是“一次性主动财务出清”，2026年Q1的强劲反弹（净利润+82.57%）标志着基本面已修复。\n   - **支撑依据**：公司管理层在股东会上的表态，以及2026年Q1营收和净利润的同比数据。\n   - **脆弱性评级：高**。该假设忽略了2026年Q1经营现金流同比-116%的严重背离。利润增长可能由大量销售费用投入（+145.6%）和低基数驱动，而非内生性增长恢复。若后续季度现金流持续为负，则“出清”叙事将被证伪。\n\n2. **假设内容**：200亿分红+百亿回购注销计划能持续支撑股价，并构成坚实的安全边际。\n   - **支撑依据*",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_五粮_000858_20260530_000420.md",
+    "llm_execution_time": 20.19492220878601,
+    "total_execution_time": 20.19892692565918
+  },
+  "success": true,
+  "error": null
+}

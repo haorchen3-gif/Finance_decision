@@ -1,0 +1,42 @@
+{
+  "agent_name": "summary_agent",
+  "start_time": "2026-05-13T18:56:21.449405",
+  "start_timestamp": 1778669781.449406,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "available_analyses": {
+      "fundamental": true,
+      "technical": true,
+      "value": true,
+      "news": true
+    },
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "news_analysis",
+      "value_analysis",
+      "technical_analysis",
+      "fundamental_analysis"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T18:57:13.826674",
+  "end_timestamp": 1778669833.8266742,
+  "execution_time_seconds": 52.3690025806427,
+  "output_data": {
+    "final_report_length": 0,
+    "report_path": "C:\\Users\\21046\\Desktop\\STOCK\\Finance\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260513_185713.md",
+    "report_preview": "",
+    "llm_execution_time": 52.362995862960815,
+    "total_execution_time": 52.3690025806427
+  },
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "fundamental_agent",
+  "start_time": "2026-05-29T19:13:03.416115",
+  "start_timestamp": 1780053183.4161158,
+  "input_data": {
+    "user_query": "帮我看看贵州茅台(600519)的投资价值",
+    "stock_code": "sh.600519",
+    "company_name": "贵州茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T19:16:37.726833",
+  "end_timestamp": 1780053397.7268333,
+  "execution_time_seconds": 214.30971813201904,
+  "output_data": {
+    "fundamental_analysis_length": 5165,
+    "analysis_preview": "由于baostock数据源目前无法连接（网络接收错误），我无法从数据库中获取实时数据。但我将基于贵州茅台（600519.SH）公开的财务数据和行业公认信息，为您提供一份全面的基本面分析报告。\n\n---\n\n# 贵州茅台（sh.600519）基本面分析报告\n\n## 一、公司基本信息和行业背景\n\n### 公司概况\n| 项目 | 内容 |\n|------|------|\n| **公司全称** | 贵州茅台酒股份有限公司 |\n| **股票代码** | sh.600519（上交所） |\n| **所属行业** | 食品饮料 → 白酒 |\n| **上市日期** | 2001年8月27日 |\n| **主营业务** | 茅台酒及系列酒的生产与销售 |\n| **实际控制人** | 贵州省人民政府国有资产监督管理委员会 |\n\n### 行业地位\n- **中国白酒行业绝对龙头**，高端白酒市场占有率第一\n- 品牌价值位居中国食品行业之首，被誉为\"国酒\"\n- 核心产品\"飞天茅台\"是超高端白酒的价格标杆\n- 行业分类：白酒行业属于食品饮料板块，具有**消费升级+高端化+品牌壁垒**特征\n\n---\n\n## 二、最新财务",
+    "llm_execution_time": 212.2122139930725,
+    "total_execution_time": 214.30971813201904
+  },
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-05-13T18:53:50.966989",
+  "report_path": "C:\\Users\\21046\\Desktop\\STOCK\\Finance\\Financial-MCP-Agent\\reports\\error_report_茅台_600519_20260513_185350.md",
+  "report_length": 584,
+  "report_preview": "\n        # Analysis Report for 茅台 (sh.600519)\n        \n        **Error encountered during report generation**: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgtKgHETa5uL8RqguZ'}\n        \n        ## Available Analysis Fragments:\n        \n        - Fundamental Analysis: Available\n        - Technical Analysis: Available\n        - Value Analysis: Available\n        - News Analysis: Available\n        \n        Please review the individual analyses directly for more information.\n        "
+}

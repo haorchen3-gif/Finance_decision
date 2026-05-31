@@ -1,0 +1,33 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-05-13T18:16:58.638519",
+  "start_timestamp": 1778667418.638519,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T18:17:39.549114",
+  "end_timestamp": 1778667459.5491147,
+  "execution_time_seconds": 40.90859603881836,
+  "output_data": {
+    "value_analysis_length": 718,
+    "analysis_preview": "### 茅台（股票代码：sh.600519）估值分析\n\n#### 1. 公司基本信息\n- **公司名称**：贵州茅台酒股份有限公司\n- **上市日期**：2001年8月27日\n- **当前股价**：数据未能获取，需通过市场查询\n- **市值**：数据未能获取，需通过市场查询\n\n#### 2. 主要估值指标\n- **市盈率（PE）**：数据未能获取\n- **市净率（PB）**：数据未能获取\n- **市销率（PS）**：数据未能获取\n- **现金流市盈率（PCF）**：数据未能获取\n\n#### 3. 行业平均水平对比\n- **行业平均PE、PB、PS**：数据未能获取，无法进行对比分析。\n\n#### 4. 历史估值水平变化趋势\n- **历史估值数据**：未能获取相关的历史估值数据，无法进行趋势分析。\n\n#### 5. 股息数据和股息收益率\n- **2025年分红计划**：\n  - **现金分红（税前）**：27.673元\n  - **现金分红（税后）**：24.9057元\n  - **股票分红**：0股\n  - **分红公告日期**：2025年4月3日\n  - **分红支付日期**：202",
+    "llm_execution_time": 39.47828555107117,
+    "total_execution_time": 40.90859603881836
+  },
+  "success": true,
+  "error": null
+}

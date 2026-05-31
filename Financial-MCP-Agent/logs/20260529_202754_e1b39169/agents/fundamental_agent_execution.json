@@ -1,0 +1,33 @@
+{
+  "agent_name": "fundamental_agent",
+  "start_time": "2026-05-29T20:27:54.523433",
+  "start_timestamp": 1780057674.523434,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T20:29:11.168913",
+  "end_timestamp": 1780057751.1689138,
+  "execution_time_seconds": 76.6444742679596,
+  "output_data": {
+    "fundamental_analysis_length": 6254,
+    "analysis_preview": "好的，我已经收集了足够的数据来进行全面的基本面分析。下面是我的完整分析报告。\n\n---\n\n# 贵州茅台（sh.600519）基本面深度分析报告\n\n> **数据截止日期：2026年5月29日 | 分析日期：2026年5月29日**\n\n---\n\n## 一、公司基本信息\n\n| 项目 | 内容 |\n|------|------|\n| **公司名称** | 贵州茅台酒股份有限公司 |\n| **股票代码** | sh.600519 |\n| **上市日期** | 2001年8月27日 |\n| **所属行业** | 酒、饮料和精制茶制造业（证监会行业分类） |\n| **总股本** | 约12.52亿股 |\n| **当前股价（约）** | 约9,986元/股（2026年5月15日） |\n| **总市值（约）** | 约1.25万亿元 |\n\n---\n\n## 二、盈利能力分析（核心指标）\n\n### 2.1 毛利率（GP Margin）—— 行业绝对领先\n\n| 年份 | 毛利率 | 趋势 |\n|:----:|:------:|:----:|\n| 2020年 | **91.41%** | — |\n| 2021年",
+    "llm_execution_time": 74.50180220603943,
+    "total_execution_time": 76.6444742679596
+  },
+  "success": true,
+  "error": null
+}

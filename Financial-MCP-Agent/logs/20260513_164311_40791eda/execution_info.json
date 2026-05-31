@@ -1,0 +1,57 @@
+{
+  "execution_id": "20260513_164311_40791eda",
+  "start_time": "2026-05-13T16:43:11.716923",
+  "start_timestamp": 1778661791.7169237,
+  "environment": {
+    "python_version": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+    "working_directory": "C:\\Users\\21046\\Desktop\\STOCK\\Finance\\Financial-MCP-Agent",
+    "environment_variables": {
+      "OPENAI_COMPATIBLE_MODEL": "gpt-5.4",
+      "OPENAI_COMPATIBLE_BASE_URL": "https://api.openai-proxy.org/v1",
+      "OPENAI_COMPATIBLE_API_KEY": "***"
+    }
+  },
+  "end_time": "2026-05-13T16:45:55.372127",
+  "end_timestamp": 1778661955.3721273,
+  "total_execution_time_seconds": 163.65520358085632,
+  "success": true,
+  "error": null,
+  "status": "completed",
+  "summary": {
+    "agents_executed": [
+      {
+        "name": "fundamental_agent",
+        "success": true,
+        "execution_time": 97.03669619560242
+      },
+      {
+        "name": "main",
+        "success": false,
+        "execution_time": 0
+      },
+      {
+        "name": "news_agent",
+        "success": true,
+        "execution_time": 75.16520357131958
+      },
+      {
+        "name": "summary_agent",
+        "success": true,
+        "execution_time": 66.57456827163696
+      },
+      {
+        "name": "technical_agent",
+        "success": true,
+        "execution_time": 25.09602689743042
+      },
+      {
+        "name": "value_agent",
+        "success": true,
+        "execution_time": 80.5122938156128
+      }
+    ],
+    "llm_interactions_count": 5,
+    "tools_used_count": 0,
+    "total_files_created": 23
+  }
+}

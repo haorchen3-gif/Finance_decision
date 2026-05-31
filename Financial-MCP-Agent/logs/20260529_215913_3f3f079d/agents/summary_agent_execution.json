@@ -1,0 +1,43 @@
+{
+  "agent_name": "summary_agent",
+  "start_time": "2026-05-29T22:00:45.832831",
+  "start_timestamp": 1780063245.8328314,
+  "input_data": {
+    "user_query": "帮我看看五粮液(000858)这只股票值得投资吗",
+    "available_analyses": {
+      "fundamental": true,
+      "technical": true,
+      "value": true,
+      "news": true
+    },
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "technical_analysis",
+      "news_analysis",
+      "value_analysis_error",
+      "value_analysis",
+      "fundamental_analysis"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T22:01:22.636102",
+  "end_timestamp": 1780063282.6361022,
+  "execution_time_seconds": 36.802273988723755,
+  "output_data": {
+    "final_report_length": 83,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_五粮液_000858_20260529_220122.md",
+    "report_preview": "# 五粮液 (sz.000858) 综合分析报告\n\n## 执行摘要\n\n**分析基准时间：2026年05月29日 (2026-05-29) 星期五 21:59:13**",
+    "llm_execution_time": 36.79727029800415,
+    "total_execution_time": 36.802273988723755
+  },
+  "success": true,
+  "error": null
+}

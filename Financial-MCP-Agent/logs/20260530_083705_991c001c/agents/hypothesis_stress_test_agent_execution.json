@@ -1,0 +1,43 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-30T08:38:48.193618",
+  "start_timestamp": 1780101528.193618,
+  "input_data": {
+    "user_query": "帮我看看津药药业(600488)这只股票值得投资吗",
+    "stock_code": "sh.600488",
+    "company_name": "津药药业",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_津药药业_600488_20260530_083848.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "technical_analysis",
+      "fundamental_analysis_error",
+      "fundamental_analysis",
+      "value_analysis",
+      "news_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-30T08:39:01.657977",
+  "end_timestamp": 1780101541.657977,
+  "execution_time_seconds": 13.462314367294312,
+  "output_data": {
+    "stress_test_length": 2651,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议为“回避/谨慎观望”，整体判断方向正确，但存在过度依赖短期技术反弹信号、低估控制权变更风险对估值重构的破坏力、以及未充分质疑基本面数据缺口的问题。建议**维持原建议（回避）但降低信心**，因为报告中的“扣非净利润逆势增长”这一核心看多依据存在数据缺口，且控制权变更可能使所有基本面分析失效。\n\n### 关键隐含假设\n\n1. **假设内容：扣非净利润增长（+26.07%）代表主营业务真实改善，是公司基本面的“唯一积极信号”。**\n   - 支撑依据：2025年报披露扣非净利润1.72亿元，同比增长26.07%。\n   - 脆弱性评级：**高**。该数据未经独立工具验证，且与营收（-9.56%）、净利润（-47.12%）、经营现金流（-76.03%）全面恶化形成严重背离。在合规风险频发（四次反垄断罚款）的背景下，扣非利润的真实性和可持续性存疑，可能是会计调整或一次性收益所致。\n\n2. **假设内容：当前股价（5.54元）的支撑位在4.80-5.00元（MA60+布林下轨），该支撑有效。**\n   - 支撑依据：技术分析显示该区间为多次测试",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_津药药业_600488_20260530_083848.md",
+    "llm_execution_time": 13.457999229431152,
+    "total_execution_time": 13.462314367294312
+  },
+  "success": true,
+  "error": null
+}

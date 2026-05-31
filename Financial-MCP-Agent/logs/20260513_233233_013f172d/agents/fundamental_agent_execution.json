@@ -1,0 +1,33 @@
+{
+  "agent_name": "fundamental_agent",
+  "start_time": "2026-05-13T23:32:33.773002",
+  "start_timestamp": 1778686353.773002,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T23:34:17.418281",
+  "end_timestamp": 1778686457.4182816,
+  "execution_time_seconds": 103.64327907562256,
+  "output_data": {
+    "fundamental_analysis_length": 6295,
+    "analysis_preview": "现在我已经收集了足够的数据，让我为您提供一份全面的贵州茅台基本面分析报告。\n\n---\n\n# 贵州茅台（sh.600519）基本面深度分析报告\n\n**分析日期：2026年5月13日**\n\n---\n\n## 一、公司基本信息与行业背景\n\n| 项目 | 内容 |\n|------|------|\n| **股票代码** | sh.600519 |\n| **公司名称** | 贵州茅台 |\n| **上市日期** | 2001年8月27日 |\n| **所属行业** | C15 酒、饮料和精制茶制造业（证监会行业分类） |\n| **总股本** | 约12.56亿股 |\n| **交易状态** | 正常交易 |\n\n贵州茅台是中国白酒行业的绝对龙头，主营贵州茅台酒及系列酒的生产与销售。公司拥有独特的酿造工艺、不可复制的产地资源（茅台镇）以及极强的品牌护城河，在高端白酒市场占据主导地位。\n\n---\n\n## 二、盈利能力分析（核心亮点）\n\n### 2.1 毛利率（GP Margin）—— 行业顶级水平\n\n| 报告期 | 毛利率 |\n|:------|:------:|\n| 2023年全年 | **91.96%** ",
+    "llm_execution_time": 101.53207898139954,
+    "total_execution_time": 103.64327907562256
+  },
+  "success": true,
+  "error": null
+}

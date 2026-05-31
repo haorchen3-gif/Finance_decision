@@ -1,0 +1,42 @@
+{
+  "agent_name": "technical_agent",
+  "start_time": "2026-05-13T18:53:46.178965",
+  "start_timestamp": 1778669626.178965,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "failed",
+  "end_time": "2026-05-13T18:53:49.111821",
+  "end_timestamp": 1778669629.111822,
+  "execution_time_seconds": 2.9318580627441406,
+  "output_data": {
+    "query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "current_date": "2026-05-13",
+    "current_date_cn": "2026年05月13日",
+    "current_time": "18:53:45",
+    "current_weekday_cn": "星期三",
+    "current_time_info": "2026年05月13日 (2026-05-13) 星期三 18:53:45",
+    "analysis_timestamp": "2026-05-13T18:53:45.930659",
+    "company_name": "茅台",
+    "stock_code": "sh.600519",
+    "fundamental_analysis_error": "Error in MCP or agent execution: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgkNwAhZiZmCcbuf2e'}",
+    "fundamental_analysis": "基本面分析过程中出现错误: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgkNwAhZiZmCcbuf2e'}",
+    "technical_analysis_error": "Error in MCP or agent execution: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgkGk2Qd8Za5xXz91B'}",
+    "technical_analysis": "技术分析过程中出现错误: Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgkGk2Qd8Za5xXz91B'}"
+  },
+  "success": false,
+  "error": "Error code: 400 - {'error': {'type': 'invalid_request_error', 'message': '`temperature` is deprecated for this model.'}, 'request_id': 'req_011CazSgkGk2Qd8Za5xXz91B'}"
+}

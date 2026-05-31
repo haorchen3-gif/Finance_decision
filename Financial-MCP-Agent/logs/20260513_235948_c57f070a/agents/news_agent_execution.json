@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-13T23:59:48.992406",
+  "start_timestamp": 1778687988.9924066,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-14T00:00:55.929861",
+  "end_timestamp": 1778688055.929861,
+  "execution_time_seconds": 66.93745446205139,
+  "output_data": {
+    "news_analysis_length": 4581,
+    "analysis_preview": "现在我已经收集了足够的信息，让我进行全面的新闻分析报告。\n\n---\n\n# 🏆 贵州茅台（sh.600519）新闻深度分析报告\n\n**报告日期：2026年5月13日**  \n**当前股价：10,069.9元**（今日下跌0.77%）\n\n---\n\n## 一、📰 核心新闻汇总与情感/风险评估\n\n### 新闻1：飞天茅台时隔8年提价（2026年3月30日）\n| 维度 | 评分 | 说明 |\n|:---|:---:|:---|\n| **情感影响** | ⭐⭐⭐⭐⭐ **5分（极正面）** | 自营零售价从1499元→1539元，合同价从1169元→1269元，时隔8年首次调整零售价，直接增厚利润 |\n| **风险影响** | ⭐⭐ **2分（低风险）** | 在行业调整期\"逆市\"提价，但茅台品牌力极强，市场接受度高 |\n| **潜在股价影响** | **利好** | 预计带来数十亿元利润增量，提振市场信心 |\n\n### 新闻2：2026年一季报出炉（2026年4月25日）\n| 维度 | 评分 | 说明 |\n|:---|:---:|:---|\n| **情感影响** | ⭐⭐⭐ **3分（中性偏正面",
+    "llm_execution_time": 65.0370020866394,
+    "total_execution_time": 66.93745446205139
+  },
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,44 @@
+{
+  "agent_name": "summary_agent",
+  "start_time": "2026-05-29T19:18:04.669510",
+  "start_timestamp": 1780053484.6695108,
+  "input_data": {
+    "user_query": "帮我看看贵州茅台(600519)的投资价值",
+    "available_analyses": {
+      "fundamental": true,
+      "technical": true,
+      "value": true,
+      "news": true
+    },
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "news_analysis",
+      "fundamental_analysis",
+      "value_analysis_error",
+      "value_analysis",
+      "technical_analysis_error",
+      "technical_analysis"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T19:18:29.939979",
+  "end_timestamp": 1780053509.9399798,
+  "execution_time_seconds": 25.26846408843994,
+  "output_data": {
+    "final_report_length": 67,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_贵州茅台_600519_20260529_191829.md",
+    "report_preview": "# 贵州茅台(600519) 综合分析报告\n\n## 执行摘要\n\n**分析基准时间：2026年05月29日（星期五）19:13:03**",
+    "llm_execution_time": 25.260673761367798,
+    "total_execution_time": 25.26846408843994
+  },
+  "success": true,
+  "error": null
+}

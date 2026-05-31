@@ -1,0 +1,33 @@
+{
+  "agent_name": "fundamental_agent",
+  "start_time": "2026-05-13T18:16:58.432465",
+  "start_timestamp": 1778667418.4324653,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T18:17:32.178137",
+  "end_timestamp": 1778667452.1781373,
+  "execution_time_seconds": 33.744673013687134,
+  "output_data": {
+    "fundamental_analysis_length": 1359,
+    "analysis_preview": "### 茅台（股票代码：sh.600519）基本面分析\n\n#### 1. 公司基本信息和行业背景\n| 股票代码 | 股票名称   | 上市日期    | 类型 | 状态 |\n|:----------|:------------|:-----------|-------:|---------:|\n| sh.600519 | 贵州茅台   | 2001-08-27 |      1 |        1 |\n\n贵州茅台是中国著名的白酒生产企业，以其高端白酒产品而闻名，尤其是茅台酒。公司在中国白酒行业中占据重要地位，市场需求稳定，品牌价值高。\n\n#### 2. 最新财务报表数据\n- **资产负债表（截至2024年12月31日）**\n  | 当前比率 | 速动比率 | 现金比率 | 负债同比增长 | 资产负债率 | 资产权益比 |\n  |----------|----------|----------|--------------|------------|------------|\n  | 4.45408  | 3.49252  | 1.05358  | 0.16088      | 0.0",
+    "llm_execution_time": 32.07178783416748,
+    "total_execution_time": 33.744673013687134
+  },
+  "success": true,
+  "error": null
+}

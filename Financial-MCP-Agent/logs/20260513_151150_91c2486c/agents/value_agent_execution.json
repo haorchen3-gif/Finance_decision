@@ -1,0 +1,46 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-05-13T15:11:51.051899",
+  "start_timestamp": 1778656311.0518992,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "failed",
+  "end_time": "2026-05-13T15:11:54.204689",
+  "end_timestamp": 1778656314.2046895,
+  "execution_time_seconds": 3.1517937183380127,
+  "output_data": {
+    "query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "current_date": "2026-05-13",
+    "current_date_cn": "2026年05月13日",
+    "current_time": "15:11:50",
+    "current_weekday_cn": "星期三",
+    "current_time_info": "2026年05月13日 (2026-05-13) 星期三 15:11:50",
+    "analysis_timestamp": "2026-05-13T15:11:50.770021",
+    "company_name": "茅台",
+    "stock_code": "sh.600519",
+    "fundamental_analysis_error": "Error in MCP or agent execution: 404 page not found",
+    "fundamental_analysis": "基本面分析过程中出现错误: 404 page not found",
+    "news_analysis_error": "Error in MCP or agent execution: 404 page not found",
+    "news_analysis": "新闻分析过程中出现错误: 404 page not found",
+    "technical_analysis_error": "Error in MCP or agent execution: 404 page not found",
+    "technical_analysis": "技术分析过程中出现错误: 404 page not found",
+    "value_analysis_error": "Error in MCP or agent execution: 404 page not found",
+    "value_analysis": "估值分析过程中出现错误: 404 page not found"
+  },
+  "success": false,
+  "error": "404 page not found"
+}

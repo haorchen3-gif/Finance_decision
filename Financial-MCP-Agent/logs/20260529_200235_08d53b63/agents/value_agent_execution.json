@@ -1,0 +1,33 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-05-29T20:02:35.982606",
+  "start_timestamp": 1780056155.982607,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T20:07:18.774074",
+  "end_timestamp": 1780056438.7740746,
+  "execution_time_seconds": 282.7898623943329,
+  "output_data": {
+    "value_analysis_length": 3721,
+    "analysis_preview": "数据源（Baostock）目前无法连接，所有基于该数据源的查询均返回网络错误。不过，我仍可基于公开已知的茅台（600519.SH）财务数据和市场共识信息，为您提供一份**基于历史数据和公开信息的估值分析**。\n\n---\n\n# 贵州茅台（sh.600519）估值分析报告\n\n**分析日期：2026年5月29日**\n\n---\n\n## 一、公司基本信息\n\n| 项目 | 数据（基于公开信息） |\n|------|---------------------|\n| **股票代码** | sh.600519（上交所） |\n| **公司全称** | 贵州茅台酒股份有限公司 |\n| **所属行业** | 白酒 / 食品饮料 |\n| **上市日期** | 2001年8月27日 |\n| **总股本** | 约12.56亿股 |\n| **当前股价（约）** | 约1,500~1,700元区间（2026年5月） |\n| **总市值（约）** | 约1.9~2.1万亿元 |\n| **行业地位** | A股\"股王\"，白酒行业绝对龙头 |\n\n> ⚠️ 注：由于数据源暂时无法连接，以下分析基于茅台公开披露的财务数据（20",
+    "llm_execution_time": 281.1352159976959,
+    "total_execution_time": 282.7898623943329
+  },
+  "success": true,
+  "error": null
+}

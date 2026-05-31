@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-29T22:14:10.340650",
+  "start_timestamp": 1780064050.3406503,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T22:15:03.593552",
+  "end_timestamp": 1780064103.593552,
+  "execution_time_seconds": 53.24430704116821,
+  "output_data": {
+    "news_analysis_length": 5379,
+    "analysis_preview": "现在我已经收集了足够的数据，让我为您提供一份全面的茅台新闻分析报告。\n\n---\n\n# 🏆 贵州茅台（600519.SH）新闻分析报告\n\n**报告日期：2026年5月29日 | 分析周期：2026年1月-5月**\n\n---\n\n## 一、最新新闻汇总与情感/风险评估\n\n### 📰 新闻1：茅台连续21年上榜《财富》最受赞赏的中国公司\n| 项目 | 内容 |\n|------|------|\n| **发布时间** | 2026年5月27日 |\n| **核心内容** | 贵州茅台连续21年上榜《财富》最受赞赏的中国公司榜单，入选全明星榜及食品饮料行业明星榜。《财富》特别肯定了茅台数字营销平台建设、传统工艺传承及核心产区生态保护。 |\n| **😊 情感评分** | **5/5（极正面）** |\n| **⚠️ 风险评分** | **1/5（极低风险）** |\n| **股价影响** | 正面——品牌价值获权威认可，增强投资者信心，对股价有中长期支撑作用 |\n\n### 📰 新闻2：茅台2026年主基调——\"以消费者为中心\"的市场化改革\n| 项目 | 内容 |\n|------|------|\n| **发布",
+    "llm_execution_time": 51.60115051269531,
+    "total_execution_time": 53.24430704116821
+  },
+  "success": true,
+  "error": null
+}

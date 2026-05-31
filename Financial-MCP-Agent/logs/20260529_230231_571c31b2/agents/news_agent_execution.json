@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-29T23:02:31.924619",
+  "start_timestamp": 1780066951.924619,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T23:03:34.689411",
+  "end_timestamp": 1780067014.6894112,
+  "execution_time_seconds": 62.75589394569397,
+  "output_data": {
+    "news_analysis_length": 5665,
+    "analysis_preview": "现在我已经收集了足够的数据，让我进行全面的新闻分析报告。\n\n---\n\n# 🏆 贵州茅台（sh.600519）新闻分析报告\n\n**报告日期：2026年5月29日（星期五）**\n**当前股价：约993.43元（前复权后），今日涨幅+3.92%**\n\n---\n\n## 一、📰 最新新闻汇总与情感/风险评估\n\n### 新闻1：茅台2026年茅友嘉年华在广东启幕\n| 项目 | 内容 |\n|------|------|\n| **来源** | 新浪新闻（2026-05-23） |\n| **摘要** | 5月21日小满时节，茅台2026年茅友嘉年华在广东江门启幕，茅台集团董事长陈华出席，通过文化IP活动深化消费者情感联结。 |\n| **情感评分** | 🟢 **4分（正面）** |\n| **风险评分** | 🟢 **1分（极低风险）** |\n| **分析** | 品牌文化建设活动，增强消费者黏性，无负面信息，属于常规正面品牌营销。 |\n\n### 新闻2：2026年马年茅台生肖酒行情暴涨，溢价超千元\n| 项目 | 内容 |\n|------|------|\n| **来源** | 腾讯新闻（2026-01-0",
+    "llm_execution_time": 61.13923144340515,
+    "total_execution_time": 62.75589394569397
+  },
+  "success": true,
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-29T21:44:44.770181",
+  "start_timestamp": 1780062284.7701817,
+  "input_data": {
+    "user_query": "帮我看看津药药业(600488)这只股票值得投资吗",
+    "stock_code": "sh.600488",
+    "company_name": "津药药业",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T21:45:40.088239",
+  "end_timestamp": 1780062340.0882392,
+  "execution_time_seconds": 55.309792041778564,
+  "output_data": {
+    "news_analysis_length": 4570,
+    "analysis_preview": "现在我已经收集了足够的数据，让我进行全面的新闻分析。\n\n---\n\n# 📰 津药药业（sh.600488）新闻分析报告\n\n**报告日期：2026年5月29日**\n**数据来源：百度新闻、东方财富、新浪财经、中证报、央广网等**\n\n---\n\n## 一、最新新闻汇总与情感/风险评估\n\n### 新闻1：贝美前列素滴眼液获批上市（2026-05-25）\n| 项目 | 内容 |\n|------|------|\n| **来源** | 中证报、界面新闻、新浪财经等多家主流媒体 |\n| **核心内容** | 子公司津药和平的贝美前列素滴眼液获国家药监局《药品注册证书》，用于降低开角型青光眼及高眼压症患者的眼压。该药品2020年1月提交申请，历时6年获批，累计研发投入约1793.48万元。2024/2025年国内销售额分别为1862万元、1669万元。 |\n| **情感评分** | ⭐⭐⭐⭐ **4分（正面）** |\n| **风险评估** | ⭐⭐ **2分（低风险）** |\n| **分析** | 这是公司眼科管线的重要突破，完善了制剂产品群，属于正面利好。但该药品市场规模较小（年销售额约1700万），对",
+    "llm_execution_time": 53.58272886276245,
+    "total_execution_time": 55.309792041778564
+  },
+  "success": true,
+  "error": null
+}

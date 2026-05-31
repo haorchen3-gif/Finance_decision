@@ -1,0 +1,32 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-05-29T23:20:40.564705",
+  "start_timestamp": 1780068040.5647051,
+  "input_data": {
+    "user_query": "帮我看看五粮液这只股票值得投资吗",
+    "stock_code": null,
+    "company_name": "五粮液",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T23:21:44.398380",
+  "end_timestamp": 1780068104.3983805,
+  "execution_time_seconds": 63.832677364349365,
+  "output_data": {
+    "value_analysis_length": 3327,
+    "analysis_preview": "现在我有足够的数据了。让我整理分析报告。\n\n---\n\n# 五粮液（sz.000858）估值分析报告\n\n**分析日期：2026年5月29日 | 最新收盘价：1,484.00元（前复权）**\n\n---\n\n## 一、公司基本信息\n\n| 项目 | 数据 |\n|------|------|\n| 股票代码 | sz.000858 |\n| 公司名称 | 五粮液 |\n| 上市日期 | 1998-04-27 |\n| 所属行业 | 酒、饮料和精制茶制造业（白酒） |\n| 总股本 | 38.82亿股 |\n| 最新收盘价（2026-05-29） | **1,484.00元（前复权）** |\n\n---\n\n## 二、当前估值指标（2026-05-29）\n\n| 估值指标 | 当前值 |\n|---------|-------|\n| **市盈率（PE-TTM）** | **26.15倍** |\n| **市净率（PB-MRQ）** | **2.57倍** |\n| **市销率（PS-TTM）** | **7.12倍** |\n| **市现率（PCF-NCFTTM）** | **-22.88倍**（负值，因经营现金流为负） |",
+    "llm_execution_time": 62.3684868812561,
+    "total_execution_time": 63.832677364349365
+  },
+  "success": true,
+  "error": null
+}

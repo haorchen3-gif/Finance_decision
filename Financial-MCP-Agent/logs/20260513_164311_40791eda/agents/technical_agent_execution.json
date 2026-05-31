@@ -1,0 +1,33 @@
+{
+  "agent_name": "technical_agent",
+  "start_time": "2026-05-13T16:43:11.952435",
+  "start_timestamp": 1778661791.9524353,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T16:43:37.048462",
+  "end_timestamp": 1778661817.0484622,
+  "execution_time_seconds": 25.09602689743042,
+  "output_data": {
+    "technical_analysis_length": 527,
+    "analysis_preview": "抱歉，这次无法完成基于实时数据的技术分析。\n\n原因是数据源接口返回了错误：**Baostock 用户未登录（code: 10001001）**，导致我现在无法获取：\n- 茅台 `sh.600519` 的基本信息\n- 最近 3–6 个月的实际日线 K 线数据\n- 进而无法基于真实数据计算 MA、MACD、RSI、支撑阻力位等指标\n\n你这次明确要求：\n- **必须使用实际数据**\n- **不能基于假设**\n- **不要用新闻工具**\n\n因此在当前数据接口不可用的情况下，我不能负责任地编造分析结果。\n\n你可以这样继续：\n1. **稍后重试**，等数据接口恢复；\n2. 如果你愿意，**把茅台最近 3–6 个月的日线数据贴给我**（至少包含 `date, open, high, low, close, volume`），我可以立刻为你做完整技术分析，包括：\n   - 趋势判断\n   - 成交量分析\n   - MA / MACD / RSI 解读\n   - 支撑位 / 阻力位识别\n   - 短期走势判断\n3. 或者你让我在下一次直接重试抓取数据。\n\n如果你愿意，我也可以先给你一个**标准化的“茅台",
+    "llm_execution_time": 23.664177894592285,
+    "total_execution_time": 25.09602689743042
+  },
+  "success": true,
+  "error": null
+}

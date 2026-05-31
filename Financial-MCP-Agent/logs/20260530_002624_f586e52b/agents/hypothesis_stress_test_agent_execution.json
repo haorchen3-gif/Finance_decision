@@ -1,0 +1,42 @@
+{
+  "agent_name": "hypothesis_stress_test_agent",
+  "start_time": "2026-05-30T00:28:29.543980",
+  "start_timestamp": 1780072109.5439808,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "has_final_report": true,
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260530_002829.md",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code",
+      "news_analysis",
+      "value_analysis",
+      "technical_analysis",
+      "fundamental_analysis",
+      "final_report",
+      "report_path"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-30T00:28:48.833322",
+  "end_timestamp": 1780072128.833322,
+  "execution_time_seconds": 19.28833794593811,
+  "output_data": {
+    "stress_test_length": 3087,
+    "stress_test_preview": "## 投资假设压力测试\n\n### 结论先行\n原投资建议（增持，目标价1,640元）基于“困境反转”逻辑，但该逻辑的脆弱性较高。报告过度依赖“提价效应”和“估值修复”两个核心假设，而忽略了业绩下滑趋势可能尚未见底、行业调整周期可能更长的反证。当前建议存在过度自信倾向，应下调信心等级，并建议等待更明确的业绩拐点信号后再做决策。\n\n### 关键隐含假设\n\n1. **假设内容：飞天茅台提价（+8.6%）将在2026年Q2-Q3财报中显著释放，推动净利润增速恢复至5%以上。**\n   - **支撑依据：** 新闻分析中2026年3月提价公告，以及报告认为提价是“重大利好”。\n   - **脆弱性评级：高**\n   - **脆弱点：** 提价能否完全传导至终端并转化为利润，取决于市场需求弹性。2026年Q1净利润增速仅+1.47%（远低于营收+6.54%），已显示成本或费用端承压。提价可能进一步抑制终端需求，导致销量下滑，最终利润增厚不及预期。\n\n2. **假设内容：当前PE 19.28倍是“历史低位”，具有安全边际，估值修复至25倍PE是合理的。**\n   - **支撑依据：** 估值分析中PE",
+    "report_path": "C:\\Users\\21046\\Desktop\\Finance_decision\\Financial-MCP-Agent\\reports\\report_茅台_600519_20260530_002829.md",
+    "llm_execution_time": 19.2838237285614,
+    "total_execution_time": 19.28833794593811
+  },
+  "success": true,
+  "error": null
+}

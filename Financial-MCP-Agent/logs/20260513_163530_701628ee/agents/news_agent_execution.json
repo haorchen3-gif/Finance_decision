@@ -1,0 +1,33 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-13T16:35:30.941204",
+  "start_timestamp": 1778661330.9412048,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T16:37:32.459053",
+  "end_timestamp": 1778661452.459053,
+  "execution_time_seconds": 121.51684832572937,
+  "output_data": {
+    "news_analysis_length": 0,
+    "analysis_preview": "",
+    "llm_execution_time": 119.89717078208923,
+    "total_execution_time": 121.51684832572937
+  },
+  "success": true,
+  "error": null
+}

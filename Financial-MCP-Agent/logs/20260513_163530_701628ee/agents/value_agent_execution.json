@@ -1,0 +1,33 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-05-13T16:35:30.946207",
+  "start_timestamp": 1778661330.9462073,
+  "input_data": {
+    "user_query": "帮我看看茅台(600519)这只股票值得投资吗",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-13T16:37:13.585893",
+  "end_timestamp": 1778661433.5858932,
+  "execution_time_seconds": 102.63868546485901,
+  "output_data": {
+    "value_analysis_length": 1533,
+    "analysis_preview": "以下为当前状态与可执行的估值分析方案。由于数据接口返回错误，尚未取得具体数值数据。以下先给出分析框架与需要的关键数据点，待数据就绪后可立即填充并给出完整结论。\n\n1) 公司基本信息（市值、股价等）\n- 需要获取数据项：最新股价、总股本、流通股本、市场估值（mktCap）、行业与上市日期等。\n- 输出形式示例：股票代码、名称、行业、上市日、最新市值、最新股价、总股本、流通股本、市盈率（若可用）、市净率（若可用）。\n\n2) 主要估值指标分析\n- 需要获取并计算：Trailing P/E、Forward P/E、P/B、P/S、EV/EBITDA（若有）。\n- 说明：若没有 forward earnings，可以市盈率（TTM）或行业中位数近似替代。\n\n3) 与行业平均对比\n- 需要获取同业估值水平（白酒行业或可比酒业龙头的行业中位/均值）。\n- 对比指标：P/E、P/B、P/S、ps-tbd等，以及分位/偏离程度。\n- 输出：茅台相对于行业的溢价/折价及意义。\n\n4) 历史估值水平变化趋势\n- 需要获取近5–10年的历史 P/E、P/B、股价/股息相关指标等时间序列数据。\n- 输出：趋势图",
+    "llm_execution_time": 101.03301310539246,
+    "total_execution_time": 102.63868546485901
+  },
+  "success": true,
+  "error": null
+}

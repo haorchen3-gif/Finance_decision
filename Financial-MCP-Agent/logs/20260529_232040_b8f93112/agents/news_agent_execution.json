@@ -1,0 +1,32 @@
+{
+  "agent_name": "news_agent",
+  "start_time": "2026-05-29T23:20:40.551197",
+  "start_timestamp": 1780068040.5511978,
+  "input_data": {
+    "user_query": "帮我看看五粮液这只股票值得投资吗",
+    "stock_code": null,
+    "company_name": "五粮液",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-05-29T23:21:51.574692",
+  "end_timestamp": 1780068111.574692,
+  "execution_time_seconds": 71.01499104499817,
+  "output_data": {
+    "news_analysis_length": 5104,
+    "analysis_preview": "现在我有足够的数据来进行全面的新闻分析了。让我整理分析报告。\n\n---\n\n# 📰 五粮液（000858.SZ）新闻深度分析报告\n\n**报告日期：2026年5月29日 | 当前股价：约1484元（前复权）**\n\n---\n\n## 一、最新新闻汇总与情感/风险评估\n\n### 📌 新闻1：五粮液2026年一季报解读——营收增33.67%，净利润增82.57%\n| 维度 | 评分 | 说明 |\n|:---|:---:|:---|\n| **情感评分** | ⭐⭐⭐⭐ **4分（正面）** | 营收228.38亿元同比+33.67%，归母净利润80.63亿元同比+82.57%，业绩大幅增长 |\n| **风险评分** | ⭐⭐⭐ **3分（中等风险）** | 经营现金流大降116%、销售费用大增145.6%，盈利质量存疑 |\n| **来源** | 网易财经 | 2026年Q1数据 |\n\n**分析**：表面看业绩亮眼，但公司披露增长主要驱动因素是\"上年同期基数较低\"（2025年Q1数据被重述调低）。更值得警惕的是经营现金流大幅下降116%，销售费用暴增145.6%，说明公司可能通过大量营销投入来拉动销售",
+    "llm_execution_time": 69.5837938785553,
+    "total_execution_time": 71.01499104499817
+  },
+  "success": true,
+  "error": null
+}
