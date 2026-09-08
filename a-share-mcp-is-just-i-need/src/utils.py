@@ -1,10 +1,18 @@
 # 工具函数，包括Baostock登录上下文管理器和日志设置
 import baostock as bs
 import logging
+import os
 import pandas as pd
+import socket
+import threading
 from contextlib import contextmanager
 from typing import List, Optional, Callable, Any
 from .data_source_interface import LoginError, DataSourceError, NoDataFoundError
+
+try:
+    import fcntl
+except ImportError:  # pragma: no cover - Windows fallback
+    fcntl = None
 
 # --- 日志设置 ---
 def setup_logging(level=logging.INFO):
@@ -20,26 +28,61 @@ def setup_logging(level=logging.INFO):
 # 获取此模块的日志记录器实例（可选，但这是好习惯）
 logger = logging.getLogger(__name__)
 
+_BAOSTOCK_THREAD_LOCK = threading.RLock()
+
+
+@contextmanager
+def baostock_connection_lock():
+    """Serialize Baostock sessions across threads and MCP subprocesses.
+
+    Baostock uses one process-global socket and its service rules disallow
+    concurrent connections from the same public IP.  LangGraph can call tools
+    in parallel and each MCP call may run in a separate process, so both a
+    thread lock and a macOS/Linux advisory file lock are needed.
+    """
+    with _BAOSTOCK_THREAD_LOCK:
+        if fcntl is None:
+            yield
+            return
+
+        lock_path = os.getenv(
+            "BAOSTOCK_LOCK_PATH", "/tmp/financial_mcp_agent_baostock.lock")
+        with open(lock_path, "a+", encoding="utf-8") as lock_file:
+            fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+            try:
+                yield
+            finally:
+                fcntl.flock(lock_file.fileno(), fcntl.LOCK_UN)
+
 # --- Baostock上下文管理器 ---
 @contextmanager
 def baostock_login_context():
     """上下文管理器，处理Baostock登录和登出。"""
-    logger.debug("Attempting Baostock login...")
-    lg = bs.login()
-    logger.debug(f"Login result: code={lg.error_code}, msg={lg.error_msg}")
+    with baostock_connection_lock():
+        logger.debug("Attempting Baostock login...")
+        timeout_seconds = float(os.getenv("BAOSTOCK_TIMEOUT_SECONDS", "10"))
+        previous_timeout = socket.getdefaulttimeout()
+        socket.setdefaulttimeout(timeout_seconds)
+        try:
+            lg = bs.login()
+        finally:
+            # The Baostock socket keeps the timeout it was created with; restore
+            # the process default for unrelated clients in this MCP process.
+            socket.setdefaulttimeout(previous_timeout)
+        logger.debug(f"Login result: code={lg.error_code}, msg={lg.error_msg}")
 
-    if lg.error_code != '0':
-        logger.error(f"Baostock login failed: {lg.error_msg}")
-        raise LoginError(f"Baostock login failed: {lg.error_msg}")
+        if lg.error_code != '0':
+            logger.error(f"Baostock login failed: {lg.error_msg}")
+            raise LoginError(f"Baostock login failed: {lg.error_msg}")
 
-    logger.info("Baostock login successful.")
-    try:
-        yield
-    finally:
-        logger.debug("Attempting Baostock logout...")
-        bs.logout()
-        logger.debug("Logout completed.")
-        logger.info("Baostock logout successful.")
+        logger.info("Baostock login successful.")
+        try:
+            yield
+        finally:
+            logger.debug("Attempting Baostock logout...")
+            bs.logout()
+            logger.debug("Logout completed.")
+            logger.info("Baostock logout successful.")
 
 # --- 通用数据获取函数 ---
 

@@ -1,8 +1,0 @@
-2026-05-13 23:58:22 - src.main - INFO - Environment Variables Loaded:
-2026-05-13 23:58:22 - src.main - INFO -   OPENAI_COMPATIBLE_MODEL: deepseek-chat
-2026-05-13 23:58:22 - src.main - INFO -   OPENAI_COMPATIBLE_BASE_URL: https://api.deepseek.com
-2026-05-13 23:58:22 - src.main - INFO -   OPENAI_COMPATIBLE_API_KEY: ********************
-2026-05-13 23:59:02 - src.main - INFO - Environment Variables Loaded:
-2026-05-13 23:59:02 - src.main - INFO -   OPENAI_COMPATIBLE_MODEL: deepseek-chat
-2026-05-13 23:59:02 - src.main - INFO -   OPENAI_COMPATIBLE_BASE_URL: https://api.deepseek.com
-2026-05-13 23:59:02 - src.main - INFO -   OPENAI_COMPATIBLE_API_KEY: ********************

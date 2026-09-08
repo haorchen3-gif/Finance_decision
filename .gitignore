@@ -1,10 +1,32 @@
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
+
+# IDE and operating-system files
 .vscode/
+.idea/
 .DS_Store
+
+# Python caches and virtual environments
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 venv/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Runtime-generated files
+Financial-MCP-Agent/logs/
+Financial-MCP-Agent/reports/
+
+# Local backups and downloaded model weights
+*.save
+*.safetensors
+*.pt
+*.pth

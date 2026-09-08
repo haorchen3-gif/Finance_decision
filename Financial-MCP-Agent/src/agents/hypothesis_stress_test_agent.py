@@ -7,14 +7,14 @@ import time
 from typing import Dict, Any
 
 from dotenv import load_dotenv
-from langchain_openai import ChatOpenAI
+from src.utils.chat_model import create_chat_model
 
 from src.utils.state_definition import AgentState
 from src.utils.logging_config import setup_logger, ERROR_ICON, SUCCESS_ICON, WAIT_ICON
 from src.utils.execution_logger import get_execution_logger
 
 
-load_dotenv(override=True)
+load_dotenv(override=False)
 
 logger = setup_logger(__name__)
 
@@ -102,6 +102,11 @@ async def hypothesis_stress_test_agent(state: AgentState) -> Dict[str, Any]:
 - 只审查最终投资建议背后的关键隐含假设。
 - 找出这些假设的脆弱点、反证信号、数据缺口和可能导致建议被修正的条件。
 - 如果原建议过度自信、依据不足或与前置分析冲突，要明确指出。
+- 审查累计/单季、合并净利润/归母净利润、TTM/报告期口径是否混用。6月30日数据默认是H1累计，不能直接称Q2单季；单季值必须由同口径累计值相减。
+- 对任何年化利润、EPS、估值区间和预计跌幅复核算术。H1累计值简单年化最多乘2；算不清或口径不一致时必须删除精确区间并标注数据不足。
+- 立案不等于违法认定；风险警示、财务重述和投资者索赔必须写为取决于监管结论、交易所规则和司法认定的条件性后果，不得断言必然发生。
+- 核对公司、子公司、联营企业及合并范围的主体关系和生效日期。已发生的出表不能写成未来情景，不同主体利润不能混用。
+- 压力场景可以描述方向，不得凭“同类案例”等模糊依据虚构精确折价率、目标价、跌幅或清算价值。
 
 输出必须是纯 Markdown，使用以下固定结构：
 
@@ -161,7 +166,7 @@ NEWS ANALYSIS:
 
         logger.info(
             f"{WAIT_ICON} HypothesisStressTestAgent: Creating ChatOpenAI with model {model_name}")
-        llm = ChatOpenAI(
+        llm = create_chat_model(
             model=model_name,
             api_key=api_key,
             base_url=base_url,

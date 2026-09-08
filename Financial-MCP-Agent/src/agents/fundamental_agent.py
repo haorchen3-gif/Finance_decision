@@ -6,7 +6,7 @@ import os
 import json
 from typing import Dict, Any, List, Optional
 from langchain_core.prompts import PromptTemplate
-from langchain_openai import ChatOpenAI
+from src.utils.chat_model import create_chat_model
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage, BaseMessage
 from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.outputs import ChatResult, ChatGeneration
@@ -17,10 +17,11 @@ from src.utils.state_definition import AgentState
 from src.tools.mcp_client import get_mcp_tools
 from src.utils.logging_config import setup_logger, ERROR_ICON, SUCCESS_ICON, WAIT_ICON
 from src.utils.execution_logger import get_execution_logger
+from src.utils.react_guard import fail_fast_react_prompt, validate_analysis_output
 from dotenv import load_dotenv
 
 # 从.env文件加载环境变量
-load_dotenv(override=True)
+load_dotenv(override=False)
 
 logger = setup_logger(__name__)
 
@@ -92,7 +93,7 @@ async def fundamental_agent(state: AgentState) -> AgentState:
         logger.info(
             f"{WAIT_ICON} FundamentalAgent: Creating ChatOpenAI with model {model_name}")
         # 创建LLM实例，设置合适的参数
-        llm = ChatOpenAI(
+        llm = create_chat_model(
             model=model_name,
             api_key=api_key,
             base_url=base_url,
@@ -125,7 +126,8 @@ async def fundamental_agent(state: AgentState) -> AgentState:
             # 3. 创建ReAct Agent - 只传入LLM和工具
             logger.info(
                 f"{WAIT_ICON} FundamentalAgent: Creating ReAct agent...")
-            agent = create_react_agent(llm, mcp_tools)
+            agent = create_react_agent(
+                llm, mcp_tools, prompt=fail_fast_react_prompt)
 
             # 4. 准备输入数据，构建详细的分析请求
             stock_code = current_data.get('stock_code', 'Unknown')
@@ -138,6 +140,15 @@ async def fundamental_agent(state: AgentState) -> AgentState:
 
 当前时间：{current_time_info}
 当前日期：{current_date}
+
+数据时点说明：不要查询尚未披露的当前季度；优先使用工具可返回的最新完整财务期。若某项数据不可得，回退到上一季度或最近年报，并明确标注实际数据期。
+
+财务口径规则：
+- 截止6月30日的利润表、现金流量表数据是上半年累计值（H1），不是第二季度单季值；截止9月30日同理是前三季度累计值。
+- 工具字段netProfit表示合并净利润（含少数股东损益）时，不得改写成归母净利润。只有来源明确写明“归属于上市公司股东/母公司股东”时才可称归母净利润。
+- 如需计算单季数据，只能用同一来源、同一指标口径的累计值相减（例如H1减Q1）；必须展示计算式。不得把H1累计值直接称作Q2单季值。
+- 同比增速必须沿用指标对应的报告期。6月30日累计指标的同比增速应写“H1同比”，不能写“Q2同比”。
+- 不同来源或不同归属口径的数字发生冲突时，并列解释差异，不据此做年化或估值推导。
 
 请进行以下基本面分析：
 1. 获取公司基本信息和行业背景
@@ -166,7 +177,8 @@ async def fundamental_agent(state: AgentState) -> AgentState:
             }
 
             # 调用 Agent执行分析
-            response = await agent.ainvoke(input_data)
+            response = await agent.ainvoke(
+                input_data, config={"recursion_limit": 32})
 
             end_time = time.time()
             execution_time = end_time - start_time
@@ -200,6 +212,8 @@ async def fundamental_agent(state: AgentState) -> AgentState:
                 logger.error(f"Unexpected response format: {type(response)}")
                 logger.error(
                     f"Response keys: {response.keys() if isinstance(response, dict) else 'Not a dict'}")
+
+            final_output = validate_analysis_output(final_output, agent_name)
 
             logger.info(
                 f"Final extracted analysis length: {len(final_output)} characters")

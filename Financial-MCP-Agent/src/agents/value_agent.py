@@ -6,7 +6,7 @@ import os
 import json
 from typing import Dict, Any, List, Optional
 from langchain_core.prompts import PromptTemplate
-from langchain_openai import ChatOpenAI  # 恢复OpenAI接口调用
+from src.utils.chat_model import create_chat_model
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage, BaseMessage
 from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.outputs import ChatResult, ChatGeneration
@@ -17,10 +17,11 @@ from src.utils.state_definition import AgentState
 from src.tools.mcp_client import get_mcp_tools
 from src.utils.logging_config import setup_logger, ERROR_ICON, SUCCESS_ICON, WAIT_ICON
 from src.utils.execution_logger import get_execution_logger
+from src.utils.react_guard import fail_fast_react_prompt, validate_analysis_output
 from dotenv import load_dotenv
 
 # 从.env文件加载环境变量
-load_dotenv(override=True)
+load_dotenv(override=False)
 
 logger = setup_logger(__name__)
 
@@ -86,7 +87,7 @@ async def value_agent(state: AgentState) -> AgentState:
 
         logger.info(f"{WAIT_ICON} ValueAgent: Creating ChatOpenAI with model {model_name}")
         # 创建LLM实例，设置合适的参数
-        llm = ChatOpenAI(
+        llm = create_chat_model(
             model=model_name,
             api_key=api_key,
             base_url=base_url,
@@ -112,13 +113,28 @@ async def value_agent(state: AgentState) -> AgentState:
             logger.info(
                 f"{SUCCESS_ICON} ValueAgent: Successfully loaded {len(mcp_tools)} tools.")
 
+            # Valuation only needs company-level prices, financials and dividends.
+            # Excluding the all-market industry/comprehensive helpers avoids a
+            # 5,000+ row Baostock query and premature unpublished-period lookups.
+            valuation_tool_names = {
+                "get_stock_basic_info",
+                "get_historical_k_data",
+                "get_profit_data",
+                "get_balance_data",
+                "get_dividend_data",
+            }
+            mcp_tools = [
+                tool for tool in mcp_tools if tool.name in valuation_tool_names
+            ]
+
             # 打印可用工具列表，便于调试
             tool_names = [tool.name for tool in mcp_tools]
             logger.info(f"Available tools: {tool_names}")
 
             # 3. 创建ReAct Agent - 只传入LLM和工具
             logger.info(f"{WAIT_ICON} ValueAgent: Creating ReAct agent...")
-            agent = create_react_agent(llm, mcp_tools)
+            agent = create_react_agent(
+                llm, mcp_tools, prompt=fail_fast_react_prompt)
 
             # 4. 准备输入数据，构建详细的分析请求
             stock_code = current_data.get('stock_code', 'Unknown')
@@ -132,13 +148,18 @@ async def value_agent(state: AgentState) -> AgentState:
 当前时间：{current_time_info}
 当前日期：{current_date}
 
+数据时点说明：不要查询尚未披露的当前季度；优先使用工具可返回的最新完整财务期。估值价格必须使用最近完整交易日的不复权收盘价并标明截止日期。
+行业对比若缺少可靠的同行估值数据，请明确标注缺失并使用公司自身历史估值区间，不要请求全市场行业列表。
+
+财务口径规则：截止6月30日的利润数据是H1累计值，不是Q2单季值；截止9月30日是前三季度累计值。工具字段netProfit若为合并净利润，不得改写成归母净利润。如需单季值，必须用同一来源、同一指标口径的累计值相减并展示计算式。不得把累计值当作单季值再乘4年化；H1简单年化最多乘2，并明确这只是敏感性检验。不同来源或不同口径的净利润不能混算。
+
 请进行以下估值分析：
 1. 获取公司基本信息（市值、股价等）
 2. 获取并分析主要估值指标（市盈率、市净率、市销率等）
 3. 将估值指标与行业平均水平进行对比分析
 4. 分析历史估值水平变化趋势
 5. 获取并分析股息数据和股息收益率
-6. 计算和分析内在价值
+6. 计算和分析内在价值；所有盈利预测、EPS和目标区间必须展示计算式，若盈利口径不稳定则只做敏感性分析并明确“不是目标价”
 7. 提供估值总结和投资建议
 
 重要限制：请专注于估值指标和财务数据分析，不要使用crawl_news工具获取新闻信息。估值分析应该基于财务指标、估值比率和历史数据，而不是新闻事件。
@@ -159,7 +180,8 @@ async def value_agent(state: AgentState) -> AgentState:
             }
 
             # 调用 Agent执行分析
-            response = await agent.ainvoke(input_data)
+            response = await agent.ainvoke(
+                input_data, config={"recursion_limit": 32})
 
             end_time = time.time()
             execution_time = end_time - start_time
@@ -197,6 +219,8 @@ async def value_agent(state: AgentState) -> AgentState:
                 logger.error(f"Unexpected response format: {type(response)}")
                 logger.error(
                     f"Response keys: {response.keys() if isinstance(response, dict) else 'Not a dict'}")
+
+            final_output = validate_analysis_output(final_output, agent_name)
 
             logger.info(
                 f"Final extracted analysis length: {len(final_output)} characters")

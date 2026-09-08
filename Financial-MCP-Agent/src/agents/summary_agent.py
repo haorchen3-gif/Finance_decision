@@ -5,9 +5,7 @@ Summary Agent: Consolidates analyses from other agents into a final report.
 import os
 import time
 from typing import Dict, Any
-from langchain_openai import ChatOpenAI  # 恢复OpenAI导入
-import torch
-from transformers import AutoTokenizer, AutoModelForCausalLM
+from src.utils.chat_model import create_chat_model
 import re
 
 from src.utils.state_definition import AgentState
@@ -16,7 +14,7 @@ from src.utils.execution_logger import get_execution_logger
 from dotenv import load_dotenv
 
 # 从.env文件加载环境变量
-load_dotenv(override=True)
+load_dotenv(override=False)
 
 logger = setup_logger(__name__)
 
@@ -123,8 +121,15 @@ def truncate_report_at_baseline_time(report_content: str, current_time_info: str
     return report_content
 
 
-def load_finr1_model(model_path="/root/code/Finance/FinR1"):
+def load_finr1_model(model_path=None):
     """加载FinR1模型"""
+    # 本地模型是可选功能。API 模式无需安装体积较大的 torch/transformers。
+    import torch
+    from transformers import AutoTokenizer, AutoModelForCausalLM
+
+    if model_path is None:
+        model_path = os.getenv("FINR1_MODEL_PATH", "/root/code/Finance/FinR1")
+
     logger.info(f"{WAIT_ICON} Loading FinR1 model from {model_path}...")
     
     try:
@@ -150,6 +155,7 @@ def load_finr1_model(model_path="/root/code/Finance/FinR1"):
 
 def generate_report_with_finr1(model, tokenizer, prompt, max_new_tokens=SUMMARY_MAX_TOKENS):
     """使用FinR1模型生成报告"""
+    import torch
     
     try:
         # 编码输入
@@ -298,6 +304,15 @@ async def summary_agent(state: AgentState) -> Dict[str, Any]:
         - 不要编造输入中没有的数据；如果需要推断，请明确写成“基于现有信息推断”。
         - 报告应偏研究纪要风格，信息密度要高，避免空泛套话。
 
+        **财务与法律口径校验（优先级高于保留原文）：**
+        - 6月30日利润表数据是H1累计值，不是Q2单季值；9月30日数据是前三季度累计值。只有用同一来源、同一指标的累计值相减并展示计算式，才能得到单季值。
+        - “合并净利润（含少数股东损益）”与“归母净利润”必须分开。不得把netProfit字段自动称作归母净利润，也不得混用两种口径计算环比、年化、EPS或目标价。
+        - 6月30日累计指标的同比增速写“H1同比”，不得写“Q2同比”。H1累计利润如作简单年化最多乘2，不得当作单季值乘4。
+        - 输入数字冲突时，先检查累计/单季、合并/归母、TTM/报告期口径；无法统一时保留冲突说明并停止相关推导，不能随意选择一个数字。
+        - 估值区间必须展示可复核计算式并说明是假设情景还是目标价；缺少稳定盈利基准时，不给未经支持的精确目标价或跌幅预测。
+        - 立案调查不等于已认定违法。风险警示、财务重述或投资者索赔均须写成条件性后果；不得断言必然ST、所有股东均可索赔或给出无数据依据的固定跌幅。
+        - 子公司、联营企业及合并范围变化必须按实际生效日期表述。已经发生的出表事项不能写成未来可能发生，也不能把不同主体的利润混为一谈。
+
         **严格遵循以下报告格式和结构：**
         
         # [公司名称]([股票代码]) 综合分析报告
@@ -373,7 +388,7 @@ async def summary_agent(state: AgentState) -> Dict[str, Any]:
         - 必须输出纯 Markdown，不要使用 ```markdown 或 ``` 代码块。
         - 必须包含并展开：执行摘要、公司概况、基本面分析、技术分析、估值分析、新闻分析、综合评估、风险因素、投资建议、附录。
         - 基本面、技术面、估值、新闻四个章节都必须有实质内容，不能只写一句总结。
-        - 尽量保留输入中的关键数字和判断；若数字之间冲突，指出冲突，不要随意选择或改写。
+        - 尽量保留输入中的关键数字和判断；若数字之间冲突，按上述财务口径规则核验。无法统一时指出冲突并停止由该数字衍生的计算。
         - 投资建议必须包含评级/态度、关键观察区间、主要上行催化、主要下行风险和适合的投资者类型。
         
         现在直接输出最终报告正文。
@@ -383,17 +398,18 @@ async def summary_agent(state: AgentState) -> Dict[str, Any]:
         if model_choice == "local":
             # 使用本地FinR1模型
             logger.info(f"{WAIT_ICON} SummaryAgent: Using local FinR1 model...")
+            local_model_path = os.getenv("FINR1_MODEL_PATH", "/root/code/Finance/FinR1")
             
             # 记录模型配置信息
             model_config = {
                 "model": "FinR1",
                 "temperature": SUMMARY_TEMPERATURE,
                 "max_tokens": SUMMARY_MAX_TOKENS,
-                "model_path": "/root/code/Finance/FinR1"
+                "model_path": local_model_path
             }
 
             # 加载FinR1模型
-            model, tokenizer = load_finr1_model()
+            model, tokenizer = load_finr1_model(local_model_path)
 
             # 组合完整的提示词
             full_prompt = f"{system_prompt}\n\n{user_prompt}"
@@ -444,7 +460,7 @@ async def summary_agent(state: AgentState) -> Dict[str, Any]:
 
             # 使用ChatOpenAI模型
             logger.info(f"{WAIT_ICON} SummaryAgent: Creating ChatOpenAI with model {model_name}")
-            llm = ChatOpenAI(
+            llm = create_chat_model(
                 model=model_name,
                 api_key=api_key,
                 base_url=base_url,

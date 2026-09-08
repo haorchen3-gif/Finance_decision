@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Only needed when USE_LOCAL_MODEL=local.
+torch>=2.6,<3
+transformers==4.51.3
+peft==0.17.0

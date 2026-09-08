@@ -70,7 +70,7 @@ logger = setup_logger(__name__)
 sys.path.insert(0, os.path.abspath(os.path.dirname(os.path.dirname(__file__))))
 
 # 加载环境变量（从.env文件）
-load_dotenv(override=True)
+load_dotenv(override=False)
 
 # 调试：打印关键环境变量以验证配置
 logger.info(f"Environment Variables Loaded:")
@@ -83,6 +83,25 @@ logger.info(
 
 # 重新设置日志记录器（确保正确配置）
 logger = setup_logger(__name__)
+
+
+def validate_runtime_config() -> None:
+    """Fail fast when the API configuration still contains template values."""
+    required_settings = {
+        "OPENAI_COMPATIBLE_API_KEY": os.getenv("OPENAI_COMPATIBLE_API_KEY", ""),
+        "OPENAI_COMPATIBLE_BASE_URL": os.getenv("OPENAI_COMPATIBLE_BASE_URL", ""),
+        "OPENAI_COMPATIBLE_MODEL": os.getenv("OPENAI_COMPATIBLE_MODEL", ""),
+    }
+    invalid_settings = [
+        name
+        for name, value in required_settings.items()
+        if not value.strip() or value.strip().lower().startswith("your_")
+    ]
+    if invalid_settings:
+        raise ValueError(
+            "请先在 Financial-MCP-Agent/.env 中填写真实配置："
+            + ", ".join(invalid_settings)
+        )
 
 
 async def main():
@@ -105,6 +124,8 @@ async def main():
         f"{SUCCESS_ICON} 执行日志系统已初始化，日志目录: {execution_logger.execution_dir}")
 
     try:
+        validate_runtime_config()
+
         # ============================================================================
         # 1. 定义LangGraph工作流 
         # ============================================================================

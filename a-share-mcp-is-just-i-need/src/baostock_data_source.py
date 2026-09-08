@@ -3,6 +3,7 @@ import baostock as bs  # Baostock数据API库，用于获取A股市场数据
 import pandas as pd    # 数据处理和分析库，用于处理返回的数据框
 from typing import List, Optional, Dict  # 类型注解支持，增强代码可读性和类型检查
 import logging         # 日志记录模块，用于跟踪程序执行和调试
+import os
 from .data_source_interface import FinancialDataSource, DataSourceError, NoDataFoundError, LoginError
 from .utils import (
     baostock_login_context,  # 登录上下文管理器，自动处理登录登出
@@ -669,12 +670,17 @@ class BaostockDataSource(FinancialDataSource):
     def _load_risk_model(self):
         """加载风险模型"""
         try:
+            risk_model_path = os.getenv("QWEN_RISK_MODEL_PATH")
+            base_model_name = os.getenv("QWEN_BASE_MODEL_PATH")
+            if not risk_model_path or not base_model_name:
+                logger.info(
+                    "未配置 QWEN_RISK_MODEL_PATH/QWEN_BASE_MODEL_PATH，跳过本地风险模型"
+                )
+                return None, None
+
             from transformers import AutoTokenizer, AutoModelForCausalLM
             from peft import PeftModel
             import torch
-            
-            risk_model_path = "/mnt/data/guyx/self-learn/Finance/qwen_risk_model"
-            base_model_name = "/mnt/data/guyx/self-learn/Finance/Qwen"
             
             # 检查CUDA可用性
             device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -708,12 +714,17 @@ class BaostockDataSource(FinancialDataSource):
     def _load_sentiment_model(self):
         """加载情感模型"""
         try:
+            sentiment_model_path = os.getenv("QWEN_SENTIMENT_MODEL_PATH")
+            base_model_name = os.getenv("QWEN_BASE_MODEL_PATH")
+            if not sentiment_model_path or not base_model_name:
+                logger.info(
+                    "未配置 QWEN_SENTIMENT_MODEL_PATH/QWEN_BASE_MODEL_PATH，跳过本地情感模型"
+                )
+                return None, None
+
             from transformers import AutoTokenizer, AutoModelForCausalLM
             from peft import PeftModel
             import torch
-            
-            sentiment_model_path = "/mnt/data/guyx/self-learn/Finance/qwen_sentiment_model"
-            base_model_name = "/mnt/data/guyx/self-learn/Finance/Qwen"
             
             # 检查CUDA可用性
             device = "cuda" if torch.cuda.is_available() else "cpu"
